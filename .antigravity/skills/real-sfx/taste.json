@@ -1,0 +1,19 @@
+{
+  "ban": [],
+  "love": [
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\stamp_impact.mp3",
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\whoosh.mp3",
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\ov_notification_chime_1.mp3"
+  ],
+  "notes": {
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\stamp_impact.mp3": "مؤثر ارتطام مفضل للحظات نزول الأختام والقبولات المعتمدة (edit-rules.md).",
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\whoosh.mp3": "انتقال سريع ونظيف للـ Wipes والقواطع البصرية فقط (بدون تكرار على كل حركة).",
+    "d:\\AlHilal-Reels-Studio\\public\\sfx\\ov_notification_chime_1.mp3": "إشعار ناعم موثوق للحظات التأكيد والإرسال النهائي."
+  },
+  "editorial_rules": {
+    "source": "assets/brand/edit-rules.md",
+    "sound_restraint": "يُمنع وضع مؤثر على كل حركة؛ تُحصر المؤثرات بالتحولات المفصلية والأختام ونقاط القطع.",
+    "priority_moments": ["transitions", "wipes", "stamps", "cta_confirmation"],
+    "voice_ducking": "يجب إبقاء المؤثرات والموسيقى دائماً أخفض من التعليق الصوتي (Audio Ducking 6-9 dB تحت الصوت)."
+  }
+}

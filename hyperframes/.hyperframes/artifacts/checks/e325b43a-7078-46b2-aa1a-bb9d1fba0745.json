@@ -1,0 +1,605 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 5,
+    "warningCount": 2,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#title",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 412.08,
+          "top": 875,
+          "right": 932.78,
+          "bottom": 1083,
+          "width": 520.7,
+          "height": 208
+        },
+        "containerSelector": "#root > div:nth-of-type(2)",
+        "text": "مشهد تفاعلي",
+        "fixHint": "Text is 521px x 208px inside 952px x 208px and overflows by up to 7px; increase the container height to at least ~215px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 64,
+          "top": 868,
+          "right": 1016,
+          "bottom": 1076,
+          "width": 952,
+          "height": 208
+        },
+        "overflow": {
+          "bottom": 7
+        },
+        "dataAttributes": {
+          "data-start": "0.2",
+          "data-duration": "4.8",
+          "data-track-index": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 412.08,
+          "y": 875,
+          "width": 520.7,
+          "height": 208
+        },
+        "firstSeen": 0.278,
+        "lastSeen": 4.722,
+        "occurrences": 9,
+        "heldMs": 4444.000000000001,
+        "times": [
+          0.278,
+          0.833,
+          1.389,
+          1.944,
+          2.5,
+          3.056,
+          3.611,
+          4.167,
+          4.722
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#title",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 412.08,
+          "top": 869,
+          "right": 932.78,
+          "bottom": 1057,
+          "width": 520.7,
+          "height": 188
+        },
+        "containerSelector": "#panel",
+        "text": "مشهد تفاعلي",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 0.67,
+        "lifetime": {
+          "start": 0.2,
+          "end": 5
+        },
+        "dataAttributes": {
+          "data-start": "0.2",
+          "data-duration": "4.8",
+          "data-track-index": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 412.08,
+          "y": 869,
+          "width": 520.7,
+          "height": 188
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.722,
+        "occurrences": 8,
+        "heldMs": 3889.0000000000005,
+        "times": [
+          0.833,
+          1.389,
+          1.944,
+          2.5,
+          3.056,
+          3.611,
+          4.167,
+          4.722
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#title > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 147.2,
+          "top": 869,
+          "right": 669.2,
+          "bottom": 962,
+          "width": 522,
+          "height": 93
+        },
+        "containerSelector": "#panel",
+        "text": "HyperFrames",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0.2,
+          "end": 5
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.2,
+          "y": 869,
+          "width": 522,
+          "height": 93
+        },
+        "firstSeen": 0.833,
+        "lastSeen": 4.722,
+        "occurrences": 8,
+        "heldMs": 3889.0000000000005,
+        "times": [
+          0.833,
+          1.389,
+          1.944,
+          2.5,
+          3.056,
+          3.611,
+          4.167,
+          4.722
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#title",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 412.08,
+          "top": 869,
+          "right": 932.78,
+          "bottom": 1057,
+          "width": 520.7,
+          "height": 188
+        },
+        "containerSelector": "#panel",
+        "text": "مشهد HyperFrames تفاعلي",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-start": "0.2",
+          "data-duration": "4.8",
+          "data-track-index": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 412.08,
+          "y": 869,
+          "width": 520.7,
+          "height": 188
+        },
+        "firstSeen": 0.5,
+        "lastSeen": 5,
+        "occurrences": 44,
+        "heldMs": 4500,
+        "times": [
+          0.5,
+          0.625,
+          0.75,
+          0.833,
+          0.875,
+          1,
+          1.125,
+          1.25,
+          1.375,
+          1.389,
+          1.5,
+          1.625,
+          1.75,
+          1.875,
+          1.944,
+          2,
+          2.125,
+          2.25,
+          2.375,
+          2.5,
+          2.625,
+          2.75,
+          2.875,
+          3,
+          3.056,
+          3.125,
+          3.25,
+          3.375,
+          3.5,
+          3.611,
+          3.625,
+          3.75,
+          3.875,
+          4,
+          4.125,
+          4.167,
+          4.25,
+          4.375,
+          4.5,
+          4.625,
+          4.722,
+          4.75,
+          4.875,
+          5
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "error",
+        "time": 0.833,
+        "selector": "#title > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 147.2,
+          "top": 869,
+          "right": 669.2,
+          "bottom": 962,
+          "width": 522,
+          "height": 93
+        },
+        "containerSelector": "#panel",
+        "text": "HyperFrames",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.2,
+          "y": 869,
+          "width": 522,
+          "height": 93
+        },
+        "firstSeen": 0.5,
+        "lastSeen": 5,
+        "occurrences": 44,
+        "heldMs": 4500,
+        "times": [
+          0.5,
+          0.625,
+          0.75,
+          0.833,
+          0.875,
+          1,
+          1.125,
+          1.25,
+          1.375,
+          1.389,
+          1.5,
+          1.625,
+          1.75,
+          1.875,
+          1.944,
+          2,
+          2.125,
+          2.25,
+          2.375,
+          2.5,
+          2.625,
+          2.75,
+          2.875,
+          3,
+          3.056,
+          3.125,
+          3.25,
+          3.375,
+          3.5,
+          3.611,
+          3.625,
+          3.75,
+          3.875,
+          4,
+          4.125,
+          4.167,
+          4.25,
+          4.375,
+          4.5,
+          4.625,
+          4.722,
+          4.75,
+          4.875,
+          5
+        ]
+      },
+      {
+        "selector": "#title",
+        "dataAttributes": {
+          "data-start": "0.2",
+          "data-duration": "4.8",
+          "data-track-index": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.2,
+          "y": 939.84,
+          "width": 785.58,
+          "height": 188
+        },
+        "time": 0.278,
+        "rect": {
+          "left": 147.2,
+          "top": 939.84,
+          "right": 932.78,
+          "bottom": 1127.84,
+          "width": 785.58,
+          "height": 188
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "مشهد تفاعلي HyperFrames",
+        "message": "<h1> \"مشهد تفاعلي HyperFrames\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.278,
+        "lastSeen": 4.722,
+        "occurrences": 9,
+        "heldMs": 4444.000000000001,
+        "times": [
+          0.278,
+          0.833,
+          1.389,
+          1.944,
+          2.5,
+          3.056,
+          3.611,
+          4.167,
+          4.722
+        ]
+      },
+      {
+        "selector": "#panel",
+        "dataAttributes": {
+          "data-start": "0.45",
+          "data-duration": "4.55",
+          "data-track-index": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 41.84,
+          "y": 864.85,
+          "width": 996.3,
+          "height": 99.19
+        },
+        "time": 0.833,
+        "rect": {
+          "left": 41.84,
+          "top": 864.85,
+          "right": 1038.14,
+          "bottom": 964.04,
+          "width": 996.3,
+          "height": 99.19
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "قالب جاهز بهوية academic-navy بمقاس 1080×1920 و ",
+        "message": "<div> \"قالب جاهز بهوية academic-navy بمقاس 1080×1920 و \" is outside the safe area: TikTok (left and right edges), Instagram Reels (left and right edges), YouTube Shorts (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.833,
+        "lastSeen": 4.722,
+        "occurrences": 8,
+        "heldMs": 3889.0000000000005,
+        "times": [
+          0.833,
+          1.389,
+          1.944,
+          2.5,
+          3.056,
+          3.611,
+          4.167,
+          4.722
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.278,
+        "selector": "#title",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 64,
+          "top": 938.84,
+          "right": 1016,
+          "bottom": 1128.84,
+          "width": 952,
+          "height": 190
+        },
+        "containerSelector": "#root > div:nth-of-type(2)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 64,
+          "top": 868,
+          "right": 1016,
+          "bottom": 1076,
+          "width": 952,
+          "height": 208
+        },
+        "overflow": {
+          "bottom": 52.84
+        },
+        "dataAttributes": {
+          "data-start": "0.2",
+          "data-duration": "4.8",
+          "data-track-index": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 64,
+          "y": 938.84,
+          "width": 952,
+          "height": 190
+        },
+        "firstSeen": 0.278,
+        "lastSeen": 0.278,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.278
+        ]
+      }
+    ],
+    "duration": 5,
+    "samples": [
+      0.278,
+      0.833,
+      1.389,
+      1.944,
+      2.5,
+      3.056,
+      3.611,
+      4.167,
+      4.722
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "error",
+        "message": "Contrast is 2.41:1; WCAG AA requires 3:1.",
+        "text": "HyperFrames",
+        "fg": "rgb(201,151,50)",
+        "bg": "rgb(247,244,239)",
+        "ratio": 2.41,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(179,134,45)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > h1 > span",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 147.203125,
+          "y": 939.8358154296875,
+          "width": 522,
+          "height": 93
+        },
+        "time": 0.278,
+        "times": [
+          0.278,
+          1.389,
+          2.5,
+          3.611,
+          4.722
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      0.278,
+      1.389,
+      2.5,
+      3.611,
+      4.722
+    ],
+    "checked": 19,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 40
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

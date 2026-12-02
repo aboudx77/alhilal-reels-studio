@@ -1,0 +1,9 @@
+.env
+.env.local
+.cache/
+
+.env
+.cache/
+.playwright-mcp/
+.venv-earshot/
+node_modules/

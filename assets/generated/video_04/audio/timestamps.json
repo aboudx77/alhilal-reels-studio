@@ -1,0 +1,1029 @@
+{
+  "audio": "assets/generated/video_04/audio/full_voiceover.mp3",
+  "duration": 40.55,
+  "language": "ar",
+  "words": [
+    {
+      "word": "ماعول؟",
+      "start": 0.0,
+      "end": 0.82,
+      "probability": 0.51
+    },
+    {
+      "word": "نفس",
+      "start": 0.82,
+      "end": 1.08,
+      "probability": 0.98
+    },
+    {
+      "word": "الشهادة",
+      "start": 1.08,
+      "end": 1.52,
+      "probability": 0.81
+    },
+    {
+      "word": "الجامعية",
+      "start": 1.52,
+      "end": 2.08,
+      "probability": 0.97
+    },
+    {
+      "word": "المعترفية،",
+      "start": 2.08,
+      "end": 3.0,
+      "probability": 0.77
+    },
+    {
+      "word": "تكلفك",
+      "start": 3.0,
+      "end": 3.66,
+      "probability": 0.86
+    },
+    {
+      "word": "أقل",
+      "start": 3.66,
+      "end": 3.96,
+      "probability": 0.98
+    },
+    {
+      "word": "بطلات",
+      "start": 3.96,
+      "end": 4.28,
+      "probability": 0.63
+    },
+    {
+      "word": "أضعاف؟",
+      "start": 4.28,
+      "end": 5.42,
+      "probability": 0.94
+    },
+    {
+      "word": "هالسؤال",
+      "start": 5.42,
+      "end": 6.1,
+      "probability": 0.84
+    },
+    {
+      "word": "هو",
+      "start": 6.1,
+      "end": 6.26,
+      "probability": 0.99
+    },
+    {
+      "word": "السبب",
+      "start": 6.26,
+      "end": 6.68,
+      "probability": 0.98
+    },
+    {
+      "word": "اللي",
+      "start": 6.68,
+      "end": 6.84,
+      "probability": 0.9
+    },
+    {
+      "word": "خلّى",
+      "start": 6.84,
+      "end": 7.18,
+      "probability": 0.63
+    },
+    {
+      "word": "مئات",
+      "start": 7.18,
+      "end": 7.52,
+      "probability": 0.94
+    },
+    {
+      "word": "الطلاب",
+      "start": 7.52,
+      "end": 7.98,
+      "probability": 0.91
+    },
+    {
+      "word": "السوريين",
+      "start": 7.98,
+      "end": 8.66,
+      "probability": 0.98
+    },
+    {
+      "word": "يتجهها",
+      "start": 8.66,
+      "end": 9.48,
+      "probability": 0.86
+    },
+    {
+      "word": "السنة",
+      "start": 9.48,
+      "end": 9.86,
+      "probability": 0.95
+    },
+    {
+      "word": "إلى",
+      "start": 9.86,
+      "end": 10.04,
+      "probability": 0.91
+    },
+    {
+      "word": "أستانة",
+      "start": 10.04,
+      "end": 10.64,
+      "probability": 0.76
+    },
+    {
+      "word": "وألماتي",
+      "start": 10.64,
+      "end": 11.22,
+      "probability": 0.71
+    },
+    {
+      "word": "بكزخستان",
+      "start": 11.22,
+      "end": 11.98,
+      "probability": 0.83
+    },
+    {
+      "word": "بدل",
+      "start": 12.58,
+      "end": 13.06,
+      "probability": 0.7
+    },
+    {
+      "word": "ما",
+      "start": 13.06,
+      "end": 13.18,
+      "probability": 0.94
+    },
+    {
+      "word": "تدفع",
+      "start": 13.18,
+      "end": 13.5,
+      "probability": 0.97
+    },
+    {
+      "word": "مبالغ",
+      "start": 13.5,
+      "end": 13.92,
+      "probability": 0.95
+    },
+    {
+      "word": "ضخم",
+      "start": 13.92,
+      "end": 14.22,
+      "probability": 0.91
+    },
+    {
+      "word": "بوجهات",
+      "start": 14.22,
+      "end": 14.72,
+      "probability": 0.93
+    },
+    {
+      "word": "تانية",
+      "start": 14.72,
+      "end": 15.16,
+      "probability": 0.95
+    },
+    {
+      "word": "بكزخستان",
+      "start": 15.16,
+      "end": 16.32,
+      "probability": 0.98
+    },
+    {
+      "word": "بطلاء",
+      "start": 16.32,
+      "end": 16.72,
+      "probability": 0.83
+    },
+    {
+      "word": "جامعات",
+      "start": 16.72,
+      "end": 17.3,
+      "probability": 0.97
+    },
+    {
+      "word": "حكومية",
+      "start": 17.3,
+      "end": 17.76,
+      "probability": 0.91
+    },
+    {
+      "word": "عريقة",
+      "start": 17.76,
+      "end": 18.32,
+      "probability": 0.98
+    },
+    {
+      "word": "أقصاتها",
+      "start": 18.32,
+      "end": 19.12,
+      "probability": 0.9
+    },
+    {
+      "word": "السنوية",
+      "start": 19.12,
+      "end": 19.6,
+      "probability": 0.98
+    },
+    {
+      "word": "واضحة",
+      "start": 19.6,
+      "end": 20.14,
+      "probability": 0.91
+    },
+    {
+      "word": "ومعولة",
+      "start": 20.14,
+      "end": 20.94,
+      "probability": 0.88
+    },
+    {
+      "word": "وتخصصات",
+      "start": 20.94,
+      "end": 21.74,
+      "probability": 0.97
+    },
+    {
+      "word": "طبيّة",
+      "start": 21.74,
+      "end": 22.16,
+      "probability": 0.77
+    },
+    {
+      "word": "وهندسية",
+      "start": 22.16,
+      "end": 22.72,
+      "probability": 0.85
+    },
+    {
+      "word": "باللغة",
+      "start": 22.72,
+      "end": 23.14,
+      "probability": 0.98
+    },
+    {
+      "word": "الإنجليزية",
+      "start": 23.14,
+      "end": 23.76,
+      "probability": 0.88
+    },
+    {
+      "word": "أو",
+      "start": 23.76,
+      "end": 23.94,
+      "probability": 0.95
+    },
+    {
+      "word": "الروسية",
+      "start": 23.94,
+      "end": 24.5,
+      "probability": 0.82
+    },
+    {
+      "word": "والأهم",
+      "start": 25.3,
+      "end": 25.78,
+      "probability": 0.93
+    },
+    {
+      "word": "للأهل،",
+      "start": 25.78,
+      "end": 26.74,
+      "probability": 0.83
+    },
+    {
+      "word": "أمان",
+      "start": 26.74,
+      "end": 27.06,
+      "probability": 0.92
+    },
+    {
+      "word": "كامل",
+      "start": 27.06,
+      "end": 27.5,
+      "probability": 0.98
+    },
+    {
+      "word": "من",
+      "start": 27.5,
+      "end": 27.64,
+      "probability": 0.99
+    },
+    {
+      "word": "لحظة",
+      "start": 27.64,
+      "end": 28.02,
+      "probability": 0.87
+    },
+    {
+      "word": "الوصول",
+      "start": 28.02,
+      "end": 28.52,
+      "probability": 0.94
+    },
+    {
+      "word": "استقبال",
+      "start": 28.52,
+      "end": 29.42,
+      "probability": 0.86
+    },
+    {
+      "word": "من",
+      "start": 29.42,
+      "end": 29.52,
+      "probability": 0.4
+    },
+    {
+      "word": "المطار",
+      "start": 29.52,
+      "end": 30.08,
+      "probability": 0.98
+    },
+    {
+      "word": "وسكن",
+      "start": 30.08,
+      "end": 30.68,
+      "probability": 0.64
+    },
+    {
+      "word": "جامعي",
+      "start": 30.68,
+      "end": 31.16,
+      "probability": 0.96
+    },
+    {
+      "word": "مجهز",
+      "start": 31.16,
+      "end": 31.64,
+      "probability": 0.97
+    },
+    {
+      "word": "من",
+      "start": 31.64,
+      "end": 31.78,
+      "probability": 1.0
+    },
+    {
+      "word": "أول",
+      "start": 31.78,
+      "end": 32.04,
+      "probability": 0.91
+    },
+    {
+      "word": "يوم",
+      "start": 32.04,
+      "end": 32.68,
+      "probability": 0.98
+    },
+    {
+      "word": "حابب",
+      "start": 32.68,
+      "end": 33.44,
+      "probability": 0.7
+    },
+    {
+      "word": "تعرف",
+      "start": 33.44,
+      "end": 33.7,
+      "probability": 0.95
+    },
+    {
+      "word": "قائمة",
+      "start": 33.7,
+      "end": 34.08,
+      "probability": 0.93
+    },
+    {
+      "word": "الجامعات",
+      "start": 34.08,
+      "end": 34.66,
+      "probability": 0.89
+    },
+    {
+      "word": "والأقصات",
+      "start": 34.66,
+      "end": 35.16,
+      "probability": 0.88
+    },
+    {
+      "word": "بالتفصيل",
+      "start": 35.16,
+      "end": 35.82,
+      "probability": 0.94
+    },
+    {
+      "word": "اكتب",
+      "start": 35.82,
+      "end": 36.46,
+      "probability": 0.82
+    },
+    {
+      "word": "كلمة",
+      "start": 36.46,
+      "end": 36.78,
+      "probability": 0.93
+    },
+    {
+      "word": "أستانة",
+      "start": 36.78,
+      "end": 37.28,
+      "probability": 0.86
+    },
+    {
+      "word": "بالتعليقات",
+      "start": 37.28,
+      "end": 37.76,
+      "probability": 0.96
+    },
+    {
+      "word": "ومنرسلك",
+      "start": 38.02,
+      "end": 38.88,
+      "probability": 0.67
+    },
+    {
+      "word": "الدليل",
+      "start": 38.88,
+      "end": 39.3,
+      "probability": 0.97
+    },
+    {
+      "word": "الكامل",
+      "start": 39.3,
+      "end": 39.72,
+      "probability": 0.91
+    },
+    {
+      "word": "على",
+      "start": 39.72,
+      "end": 39.8,
+      "probability": 0.78
+    },
+    {
+      "word": "الخاص",
+      "start": 39.8,
+      "end": 40.14,
+      "probability": 0.97
+    },
+    {
+      "word": "فورا",
+      "start": 40.14,
+      "end": 40.52,
+      "probability": 0.98
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.42,
+      "text": "ماعول؟ نفس الشهادة الجامعية المعترفية، تكلفك أقل بطلات أضعاف؟",
+      "words": [
+        {
+          "word": "ماعول؟",
+          "start": 0.0,
+          "end": 0.82,
+          "probability": 0.51
+        },
+        {
+          "word": "نفس",
+          "start": 0.82,
+          "end": 1.08,
+          "probability": 0.98
+        },
+        {
+          "word": "الشهادة",
+          "start": 1.08,
+          "end": 1.52,
+          "probability": 0.81
+        },
+        {
+          "word": "الجامعية",
+          "start": 1.52,
+          "end": 2.08,
+          "probability": 0.97
+        },
+        {
+          "word": "المعترفية،",
+          "start": 2.08,
+          "end": 3.0,
+          "probability": 0.77
+        },
+        {
+          "word": "تكلفك",
+          "start": 3.0,
+          "end": 3.66,
+          "probability": 0.86
+        },
+        {
+          "word": "أقل",
+          "start": 3.66,
+          "end": 3.96,
+          "probability": 0.98
+        },
+        {
+          "word": "بطلات",
+          "start": 3.96,
+          "end": 4.28,
+          "probability": 0.63
+        },
+        {
+          "word": "أضعاف؟",
+          "start": 4.28,
+          "end": 5.42,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 5.42,
+      "end": 8.66,
+      "text": "هالسؤال هو السبب اللي خلّى مئات الطلاب السوريين",
+      "words": [
+        {
+          "word": "هالسؤال",
+          "start": 5.42,
+          "end": 6.1,
+          "probability": 0.84
+        },
+        {
+          "word": "هو",
+          "start": 6.1,
+          "end": 6.26,
+          "probability": 0.99
+        },
+        {
+          "word": "السبب",
+          "start": 6.26,
+          "end": 6.68,
+          "probability": 0.98
+        },
+        {
+          "word": "اللي",
+          "start": 6.68,
+          "end": 6.84,
+          "probability": 0.9
+        },
+        {
+          "word": "خلّى",
+          "start": 6.84,
+          "end": 7.18,
+          "probability": 0.63
+        },
+        {
+          "word": "مئات",
+          "start": 7.18,
+          "end": 7.52,
+          "probability": 0.94
+        },
+        {
+          "word": "الطلاب",
+          "start": 7.52,
+          "end": 7.98,
+          "probability": 0.91
+        },
+        {
+          "word": "السوريين",
+          "start": 7.98,
+          "end": 8.66,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 8.66,
+      "end": 11.98,
+      "text": "يتجهها السنة إلى أستانة وألماتي بكزخستان",
+      "words": [
+        {
+          "word": "يتجهها",
+          "start": 8.66,
+          "end": 9.48,
+          "probability": 0.86
+        },
+        {
+          "word": "السنة",
+          "start": 9.48,
+          "end": 9.86,
+          "probability": 0.95
+        },
+        {
+          "word": "إلى",
+          "start": 9.86,
+          "end": 10.04,
+          "probability": 0.91
+        },
+        {
+          "word": "أستانة",
+          "start": 10.04,
+          "end": 10.64,
+          "probability": 0.76
+        },
+        {
+          "word": "وألماتي",
+          "start": 10.64,
+          "end": 11.22,
+          "probability": 0.71
+        },
+        {
+          "word": "بكزخستان",
+          "start": 11.22,
+          "end": 11.98,
+          "probability": 0.83
+        }
+      ]
+    },
+    {
+      "start": 12.84,
+      "end": 15.16,
+      "text": "بدل ما تدفع مبالغ ضخم بوجهات تانية",
+      "words": [
+        {
+          "word": "بدل",
+          "start": 12.58,
+          "end": 13.06,
+          "probability": 0.7
+        },
+        {
+          "word": "ما",
+          "start": 13.06,
+          "end": 13.18,
+          "probability": 0.94
+        },
+        {
+          "word": "تدفع",
+          "start": 13.18,
+          "end": 13.5,
+          "probability": 0.97
+        },
+        {
+          "word": "مبالغ",
+          "start": 13.5,
+          "end": 13.92,
+          "probability": 0.95
+        },
+        {
+          "word": "ضخم",
+          "start": 13.92,
+          "end": 14.22,
+          "probability": 0.91
+        },
+        {
+          "word": "بوجهات",
+          "start": 14.22,
+          "end": 14.72,
+          "probability": 0.93
+        },
+        {
+          "word": "تانية",
+          "start": 14.72,
+          "end": 15.16,
+          "probability": 0.95
+        }
+      ]
+    },
+    {
+      "start": 15.16,
+      "end": 18.32,
+      "text": "بكزخستان بطلاء جامعات حكومية عريقة",
+      "words": [
+        {
+          "word": "بكزخستان",
+          "start": 15.16,
+          "end": 16.32,
+          "probability": 0.98
+        },
+        {
+          "word": "بطلاء",
+          "start": 16.32,
+          "end": 16.72,
+          "probability": 0.83
+        },
+        {
+          "word": "جامعات",
+          "start": 16.72,
+          "end": 17.3,
+          "probability": 0.97
+        },
+        {
+          "word": "حكومية",
+          "start": 17.3,
+          "end": 17.76,
+          "probability": 0.91
+        },
+        {
+          "word": "عريقة",
+          "start": 17.76,
+          "end": 18.32,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 18.32,
+      "end": 20.94,
+      "text": "أقصاتها السنوية واضحة ومعولة",
+      "words": [
+        {
+          "word": "أقصاتها",
+          "start": 18.32,
+          "end": 19.12,
+          "probability": 0.9
+        },
+        {
+          "word": "السنوية",
+          "start": 19.12,
+          "end": 19.6,
+          "probability": 0.98
+        },
+        {
+          "word": "واضحة",
+          "start": 19.6,
+          "end": 20.14,
+          "probability": 0.91
+        },
+        {
+          "word": "ومعولة",
+          "start": 20.14,
+          "end": 20.94,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "start": 20.94,
+      "end": 24.5,
+      "text": "وتخصصات طبيّة وهندسية باللغة الإنجليزية أو الروسية",
+      "words": [
+        {
+          "word": "وتخصصات",
+          "start": 20.94,
+          "end": 21.74,
+          "probability": 0.97
+        },
+        {
+          "word": "طبيّة",
+          "start": 21.74,
+          "end": 22.16,
+          "probability": 0.77
+        },
+        {
+          "word": "وهندسية",
+          "start": 22.16,
+          "end": 22.72,
+          "probability": 0.85
+        },
+        {
+          "word": "باللغة",
+          "start": 22.72,
+          "end": 23.14,
+          "probability": 0.98
+        },
+        {
+          "word": "الإنجليزية",
+          "start": 23.14,
+          "end": 23.76,
+          "probability": 0.88
+        },
+        {
+          "word": "أو",
+          "start": 23.76,
+          "end": 23.94,
+          "probability": 0.95
+        },
+        {
+          "word": "الروسية",
+          "start": 23.94,
+          "end": 24.5,
+          "probability": 0.82
+        }
+      ]
+    },
+    {
+      "start": 25.36,
+      "end": 28.52,
+      "text": "والأهم للأهل، أمان كامل من لحظة الوصول",
+      "words": [
+        {
+          "word": "والأهم",
+          "start": 25.3,
+          "end": 25.78,
+          "probability": 0.93
+        },
+        {
+          "word": "للأهل،",
+          "start": 25.78,
+          "end": 26.74,
+          "probability": 0.83
+        },
+        {
+          "word": "أمان",
+          "start": 26.74,
+          "end": 27.06,
+          "probability": 0.92
+        },
+        {
+          "word": "كامل",
+          "start": 27.06,
+          "end": 27.5,
+          "probability": 0.98
+        },
+        {
+          "word": "من",
+          "start": 27.5,
+          "end": 27.64,
+          "probability": 0.99
+        },
+        {
+          "word": "لحظة",
+          "start": 27.64,
+          "end": 28.02,
+          "probability": 0.87
+        },
+        {
+          "word": "الوصول",
+          "start": 28.02,
+          "end": 28.52,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 28.52,
+      "end": 32.68,
+      "text": "استقبال من المطار وسكن جامعي مجهز من أول يوم",
+      "words": [
+        {
+          "word": "استقبال",
+          "start": 28.52,
+          "end": 29.42,
+          "probability": 0.86
+        },
+        {
+          "word": "من",
+          "start": 29.42,
+          "end": 29.52,
+          "probability": 0.4
+        },
+        {
+          "word": "المطار",
+          "start": 29.52,
+          "end": 30.08,
+          "probability": 0.98
+        },
+        {
+          "word": "وسكن",
+          "start": 30.08,
+          "end": 30.68,
+          "probability": 0.64
+        },
+        {
+          "word": "جامعي",
+          "start": 30.68,
+          "end": 31.16,
+          "probability": 0.96
+        },
+        {
+          "word": "مجهز",
+          "start": 31.16,
+          "end": 31.64,
+          "probability": 0.97
+        },
+        {
+          "word": "من",
+          "start": 31.64,
+          "end": 31.78,
+          "probability": 1.0
+        },
+        {
+          "word": "أول",
+          "start": 31.78,
+          "end": 32.04,
+          "probability": 0.91
+        },
+        {
+          "word": "يوم",
+          "start": 32.04,
+          "end": 32.68,
+          "probability": 0.98
+        }
+      ]
+    },
+    {
+      "start": 32.68,
+      "end": 35.82,
+      "text": "حابب تعرف قائمة الجامعات والأقصات بالتفصيل",
+      "words": [
+        {
+          "word": "حابب",
+          "start": 32.68,
+          "end": 33.44,
+          "probability": 0.7
+        },
+        {
+          "word": "تعرف",
+          "start": 33.44,
+          "end": 33.7,
+          "probability": 0.95
+        },
+        {
+          "word": "قائمة",
+          "start": 33.7,
+          "end": 34.08,
+          "probability": 0.93
+        },
+        {
+          "word": "الجامعات",
+          "start": 34.08,
+          "end": 34.66,
+          "probability": 0.89
+        },
+        {
+          "word": "والأقصات",
+          "start": 34.66,
+          "end": 35.16,
+          "probability": 0.88
+        },
+        {
+          "word": "بالتفصيل",
+          "start": 35.16,
+          "end": 35.82,
+          "probability": 0.94
+        }
+      ]
+    },
+    {
+      "start": 35.82,
+      "end": 37.52,
+      "text": "اكتب كلمة أستانة بالتعليقات",
+      "words": [
+        {
+          "word": "اكتب",
+          "start": 35.82,
+          "end": 36.46,
+          "probability": 0.82
+        },
+        {
+          "word": "كلمة",
+          "start": 36.46,
+          "end": 36.78,
+          "probability": 0.93
+        },
+        {
+          "word": "أستانة",
+          "start": 36.78,
+          "end": 37.28,
+          "probability": 0.86
+        },
+        {
+          "word": "بالتعليقات",
+          "start": 37.28,
+          "end": 37.76,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 38.02,
+      "end": 40.52,
+      "text": "ومنرسلك الدليل الكامل على الخاص فورا",
+      "words": [
+        {
+          "word": "ومنرسلك",
+          "start": 38.02,
+          "end": 38.88,
+          "probability": 0.67
+        },
+        {
+          "word": "الدليل",
+          "start": 38.88,
+          "end": 39.3,
+          "probability": 0.97
+        },
+        {
+          "word": "الكامل",
+          "start": 39.3,
+          "end": 39.72,
+          "probability": 0.91
+        },
+        {
+          "word": "على",
+          "start": 39.72,
+          "end": 39.8,
+          "probability": 0.78
+        },
+        {
+          "word": "الخاص",
+          "start": 39.8,
+          "end": 40.14,
+          "probability": 0.97
+        },
+        {
+          "word": "فورا",
+          "start": 40.14,
+          "end": 40.52,
+          "probability": 0.98
+        }
+      ]
+    }
+  ]
+}

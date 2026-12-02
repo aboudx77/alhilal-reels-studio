@@ -1,0 +1,46 @@
+[
+  {
+    "filename": "upbeat_1.mp3",
+    "mood": "upbeat_editorial",
+    "usage": "ريلزات تحفيزية سريعة مع الصوت الرجالي الحيوي",
+    "title": "Upbeat loop",
+    "creator": "mistermender",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/mistermender/sounds/512340",
+    "audio_url": "https://cdn.freesound.org/previews/512/512340_5332360-hq.mp3",
+    "duration_sec": 57.64
+  },
+  {
+    "filename": "upbeat_2.mp3",
+    "mood": "upbeat_editorial",
+    "usage": "ريلزات تحفيزية وإعلانية حديثة مع الصوت الرجالي الحيوي",
+    "title": "electro-pop 01 loop",
+    "creator": "frankum",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/frankum/sounds/208520",
+    "audio_url": "https://cdn.freesound.org/previews/208/208520_2305278-hq.mp3",
+    "duration_sec": 22.54
+  },
+  {
+    "filename": "advisory_1.mp3",
+    "mood": "warm_minimal_advisory",
+    "usage": "ريلزات استشارية وتوعوية دافئة مع الصوت الأنثوي Aoede",
+    "title": "Peaceful Acoustic 1.wav",
+    "creator": "TomchikRec",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/TomchikRec/sounds/273227",
+    "audio_url": "https://cdn.freesound.org/previews/273/273227_5190882-hq.mp3",
+    "duration_sec": 28.0
+  },
+  {
+    "filename": "advisory_2.mp3",
+    "mood": "warm_minimal_advisory",
+    "usage": "ريلزات استشارية وعميقة مع الصوت الأنثوي Aoede",
+    "title": "Chill Lofi Melody Loop 95 BPM.wav",
+    "creator": "holizna",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/holizna/sounds/629147",
+    "audio_url": "https://cdn.freesound.org/previews/629/629147_12574855-hq.mp3",
+    "duration_sec": 40.42
+  }
+]

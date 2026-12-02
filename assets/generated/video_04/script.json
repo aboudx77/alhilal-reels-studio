@@ -1,0 +1,74 @@
+{
+  "videoId": "video_04",
+  "fps": 30,
+  "mode": "organic",
+  "track": "advisory_ui",
+  "surfacePalette": "v2.5-polarity-flips",
+  "voicePersona": "female",
+  "voiceName": "Aoede",
+  "oneSentenceIdea": "لماذا يختار الطلاب السوريون أستانا وألماتي في كازاخستان للدراسة الجامعية بتكلفة أقل بثلاث أضعاف من وجهات أخرى مع اعتراف دولي وسكن مجهز.",
+  "scenes": [
+    {
+      "id": "scene_01_map_hook",
+      "type": "hook",
+      "surface": "dark",
+      "component": "remotion-maps + KineticHeader",
+      "deliveryEn": "Speak in a light, youthful, expressive Syrian female voice (Aoede). Start with genuine surprise and rising curiosity on 'معقول… نفس الشهادة الجامعية المعترف فيها… تكلّفك أقل بتلات أضعاف؟', with a crisp 0.35s pause before 'تلات أضعاف'.",
+      "ttsText": "معقول… نفس الشهادة الجامعية المعترف فيها… تكلّفك أقل بتلات أضعاف؟",
+      "vo": "معقول… نفس الشهادة الجامعية المعترف فيها… تكلّفك أقل بتلات أضعاف؟",
+      "duration": 156,
+      "voDur": 5.2,
+      "voStartSec": 0.0
+    },
+    {
+      "id": "scene_02_vox_compare",
+      "type": "explainer",
+      "surface": "light",
+      "component": "vox-explainer Comparison Cards",
+      "deliveryEn": "Warm, confident conversational tone explaining why hundreds of Syrian students chose Astana and Almaty this year instead of expensive destinations.",
+      "ttsText": "هالسؤال هو السبب اللي خلّى مئات الطلاب السوريين يتّجهوا هالسنة إلى أستانا وألماتي بِكازاخِستان!",
+      "vo": "هالسؤال هو السبب اللي خلّى مئات الطلاب السوريين يتّجهوا هالسنة إلى أستانا وألماتي بِكازاخِستان!",
+      "duration": 218,
+      "voDur": 7.28,
+      "voStartSec": 5.2
+    },
+    {
+      "id": "scene_03_cities_and_tuition",
+      "type": "explainer",
+      "surface": "dark",
+      "component": "remotion-maps + vox-explainer",
+      "deliveryEn": "Clear, steady editorial pace highlighting public universities, clear annual tuition, and medical/engineering programs in English or Russian.",
+      "ttsText": "بدل ما تدفع مبالغ ضخمة بوجهات تانية… بِكازاخِستان بتلاقي جامعات حكومية عريقة، أقساطها السنوية واضحة ومعقولة، وتخصّصات طبية وهندسية باللغة الإنكليزية أو الروسية.",
+      "vo": "بدل ما تدفع مبالغ ضخمة بوجهات تانية… بِكازاخِستان بتلاقي جامعات حكومية عريقة، أقساطها السنوية واضحة ومعقولة، وتخصّصات طبية وهندسية باللغة الإنكليزية أو الروسية.",
+      "duration": 359,
+      "voDur": 11.96,
+      "voStartSec": 12.48
+    },
+    {
+      "id": "scene_04_parents_reassurance",
+      "type": "reassurance",
+      "surface": "light",
+      "component": "vox-explainer Safety & Dorms",
+      "deliveryEn": "Warm, reassuring tone addressed to parents: airport pickup and ready university dorms from day one.",
+      "ttsText": "والأهم للأهل؟ أمان كامل من لحظة الوصول… استقبال من المطار، وسكن جامعي مجهّز من أول يوم.",
+      "vo": "والأهم للأهل؟ أمان كامل من لحظة الوصول… استقبال من المطار، وسكن جامعي مجهّز من أول يوم.",
+      "duration": 250,
+      "voDur": 8.32,
+      "voStartSec": 24.44
+    },
+    {
+      "id": "scene_05_cta",
+      "type": "cta",
+      "surface": "dark",
+      "component": "CommentToDMCTA",
+      "deliveryEn": "Bright, inviting CTA energy with clear emphasis on the keyword 'أستانا'.",
+      "ttsText": "حابب تعرف قائمة الجامعات والأقساط بالتفصيل؟ اكتب كلمة أستانا بالتعليقات… وبنرسلك الدليل الكامل عالخاص فوراً!",
+      "vo": "حابب تعرف قائمة الجامعات والأقساط بالتفصيل؟ اكتب كلمة أستانا بالتعليقات… وبنرسلك الدليل الكامل عالخاص فوراً!",
+      "duration": 234,
+      "voDur": 7.8,
+      "voStartSec": 32.76
+    }
+  ],
+  "voiceover": "assets/generated/video_04/audio/full_voiceover.mp3",
+  "voVolume": 1.0
+}

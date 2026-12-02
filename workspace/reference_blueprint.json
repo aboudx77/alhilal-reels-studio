@@ -1,0 +1,102 @@
+{
+  "audit_metadata": {
+    "title": "Forensic Reference Analysis Blueprint",
+    "target_brand": "شركة الهلال للاستشارات التعليمية",
+    "total_videos_analyzed": 24,
+    "audit_date": "2026-11-21",
+    "source_directory": "assets/references/",
+    "tools_used": ["ffprobe", "ffmpeg scene cut detection", "PIL visual contact sheet analysis"]
+  },
+  "aggregate_statistics": {
+    "total_videos": 24,
+    "duration": {
+      "min_sec": 5.07,
+      "max_sec": 64.77,
+      "mean_sec": 27.94,
+      "median_sec": 20.0,
+      "recommended_reel_duration_sec": "25 - 35 seconds (750 - 1050 frames @ 30fps)"
+    },
+    "aspect_ratio": {
+      "dominant": "9:16 (720x1280 and 480x864, target Remotion output: 1080x1920 high-res)"
+    },
+    "framerate": 30.0,
+    "shot_pacing": {
+      "min_shots": 1,
+      "max_shots": 18,
+      "mean_shots": 3.8,
+      "asl_kinetic_montages_sec": 2.6,
+      "asl_kinetic_montages_frames": 78,
+      "continuous_ui_flow_duration_sec": 22.15,
+      "recommended_shot_duration_sec": "2.5s to 4.5s (75 - 135 frames per scene)"
+    },
+    "audio_profile": {
+      "has_audio_ratio": "100% (24/24)",
+      "voiceover_presence": "Dominant (Clear Syrian or Levantine / Gulf dialect)",
+      "bgm_ducking": "Background music ducked by -12dB under speech",
+      "target_loudness_lufs": -16.0,
+      "max_peak_db": -1.5
+    }
+  },
+  "archetypes_discovered": [
+    {
+      "name": "Archetype A: Educational Interactive UI Flow",
+      "prevalence_percentage": 79.2,
+      "sample_count": "19 of 24 videos",
+      "examples": ["Edura Education Services", "Isastudy", "Elite Team (فريق النخبة)"],
+      "visual_anatomy": {
+        "camera_movement": "Continuous subtle zoom (1.00 -> 1.05) without harsh jump cuts",
+        "top_header": "Fixed Agency Logo & Emblem in upper safe zone (y: 120-160px)",
+        "center_stage": "Interactive UI Mockup (Search bar, toggle tabs 'تركي/إنجليزي', GPA sliders '43%', numbered checklist cards)",
+        "color_palette": "Clean off-white / mint or luxury dark charcoal background with gold/amber/green accent buttons",
+        "typography": "Modern geometric Arabic sans-serif (Cairo / Alexandria / IBM Plex Sans Arabic), 3 to 8 words per view",
+        "cta_mechanics": "Final 4 seconds display Brand Emblem + Rounded WhatsApp Pill Button ('راسلنا على واتساب' with phone number) + Instagram handle + QR Code"
+      },
+      "remotion_component_mapping": "Series with SceneComponent using 'features', 'list', 'counter' and 'cta'"
+    },
+    {
+      "name": "Archetype B: Kinetic Typographic & Collage Montage",
+      "prevalence_percentage": 20.8,
+      "sample_count": "5 of 24 videos",
+      "examples": ["PC HAS BEEN", "Coursinity", "Dima Creative"],
+      "visual_anatomy": {
+        "camera_movement": "Fast cuts every 1.5 - 3.0 seconds (45 - 90 frames)",
+        "imagery": "3D device mockups (iPhone, retro monitor, tilted cards, paper grain texture)",
+        "typography": "High-contrast editorial kinetic type with large bold keywords (Alexandria / Changa / Anton)",
+        "highlight_mechanism": "Word color shift to brand accent or rectangular highlight badge behind word",
+        "cta_mechanics": "Quick logo reveal with action verb and website link"
+      },
+      "remotion_component_mapping": "Neon kit ('pop', 'words', 'burst', 'chart') in src/neon/scenes.tsx"
+    }
+  ],
+  "production_rules_extracted": {
+    "safe_zones": {
+      "top_padding": 160,
+      "bottom_padding": 320,
+      "horizontal_padding": 64,
+      "right_margin_icon_clearance": 120
+    },
+    "typography_limits": {
+      "max_words_per_scene": 8,
+      "highlighted_words_max": 2,
+      "highlight_color": "#EDC065",
+      "font_family_headlines": "Alexandria / Cairo",
+      "font_family_body": "IBM Plex Sans Arabic",
+      "font_family_ghost": "Aref Ruqaa"
+    },
+    "motion_physics": {
+      "stiffness": 130,
+      "damping": 14,
+      "mass": 0.8,
+      "stagger_frames": 4
+    },
+    "cta_standards": {
+      "whatsapp_button": {
+        "text": "تواصل معنا عبر واتساب",
+        "background": "linear-gradient(90deg, #25D366 0%, #128C7E 100%)",
+        "icon": "PhoneCall / MessageCircle"
+      },
+      "qr_code_support": true,
+      "social_handle": "@alhilal.education"
+    }
+  }
+}

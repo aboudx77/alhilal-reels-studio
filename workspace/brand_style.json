@@ -1,0 +1,249 @@
+{
+  "brand": {
+    "name_ar": "شركة الهلال للاستشارات الأكاديمية والتعليمية",
+    "name_en": "Al-Hilal Education",
+    "account_name": "Al-Hilal Education",
+    "handle": "@alhilal.education",
+    "specialties": [
+      "القبول الجامعي في تركيا",
+      "القبول الجامعي في قبرص",
+      "القبول الجامعي في كازاخستان",
+      "الفيز والإقامات الدراسية",
+      "معادلة الشهادات والاستشارات الطلابية"
+    ],
+    "logo_path": "assets/brand/logo.png",
+    "emblem_path": "assets/brand/emblem.png"
+  },
+  "palette_governance": {
+    "system": "Dynamic Topic-Based Palettes",
+    "consecutive_ban_rule": "يُحظر استخدام نفس الثيم في فيديوهين متتاليين لضمان تنوع المحتوى البصري وإنهاء التكرار",
+    "luxury_gold_restriction": "الثيم الفحمي والذهبي (luxury-gold) محجوز حصرياً للمنح الكبرى والخصومات الاستثنائية، ويُمنع تثبيته كقالب افتراضي لجميع الفيديوهات",
+    "anti_slop_rules": [
+      "حظر التدرجات البنفسجية النيونية (Purple Gradients)",
+      "حظر الظلال الثقيلة المبتذلة (Heavy Tacky Drop Shadows)",
+      "اعتماد تباين طباعي تحريري نظيف وعالي المقروئية (High Contrast Editorial Aesthetics)"
+    ],
+    "logo_protection": {
+      "rule": "ثبات ألوان لوغو شركة الهلال الأصلية دائماً دون أي تغيير أو عكس للألوان",
+      "implementation": "استخدام حاوية/شارة ذكية (Adaptive Pill/Badge) بخلفية بيضاء زجاجية ناعمة وحدود ذهبية خافتة تتكيف تلقائياً لتضمن وضوحاً كاملاً 100% على الخلفيات الداكنة والفاتحة"
+    }
+  },
+  "theme_presets": {
+    "academic-navy": {
+      "id": "academic-navy",
+      "name_ar": "الكحلي الأكاديمي والبيج الدافئ",
+      "use_cases": ["التسجيل الجامعي المباشر", "التخصصات الطبية والهندسية", "مقارنات الجامعات والاعترافات"],
+      "bg": "#F7F4EF",
+      "card": "#FFFFFF",
+      "text": "#14213D",
+      "muted": "#5A6578",
+      "primary": "#C99732",
+      "primary_soft": "rgba(201, 151, 50, 0.16)",
+      "accent": "#14213D",
+      "dot": "rgba(20, 33, 61, 0.08)",
+      "card_border": "rgba(20, 33, 61, 0.08)",
+      "is_dark": false,
+      "badge": {
+        "bg": "rgba(255, 255, 255, 0.94)",
+        "border": "rgba(201, 151, 50, 0.35)",
+        "shadow": "0 8px 24px rgba(20, 33, 61, 0.08)"
+      }
+    },
+    "visa-clean": {
+      "id": "visa-clean",
+      "name_ar": "السلايت الرسمي النظيف",
+      "use_cases": ["الفيزا الدراسية ومواعيد السفارات", "الإقامات الطلابية وتصاريح السفر", "تعديل الشهادات والأوراق الرسمية"],
+      "bg": "#F8FAFC",
+      "card": "#FFFFFF",
+      "text": "#0F172A",
+      "muted": "#64748B",
+      "primary": "#1D4ED8",
+      "primary_soft": "rgba(29, 78, 216, 0.12)",
+      "accent": "#0F766E",
+      "dot": "rgba(15, 23, 42, 0.06)",
+      "card_border": "rgba(15, 23, 42, 0.08)",
+      "is_dark": false,
+      "badge": {
+        "bg": "rgba(255, 255, 255, 0.96)",
+        "border": "rgba(29, 78, 216, 0.25)",
+        "shadow": "0 8px 24px rgba(15, 23, 42, 0.06)"
+      }
+    },
+    "luxury-gold": {
+      "id": "luxury-gold",
+      "name_ar": "الفحمي والذهبي الملكي",
+      "use_cases": ["المنح التركية والجامعية الكبرى", "الخصومات الحصرية والفرص الاستثنائية", "المقاعد المحدودة للطب البشري"],
+      "bg": "#0A0C10",
+      "card": "rgba(24, 26, 32, 0.88)",
+      "text": "#F8FAFC",
+      "muted": "#94A3B8",
+      "primary": "#EDC065",
+      "primary_soft": "rgba(237, 192, 101, 0.22)",
+      "accent": "#FF4D57",
+      "dot": "rgba(255, 255, 255, 0.08)",
+      "card_border": "rgba(237, 192, 101, 0.28)",
+      "is_dark": true,
+      "badge": {
+        "bg": "rgba(255, 255, 255, 0.96)",
+        "border": "rgba(237, 192, 101, 0.45)",
+        "shadow": "0 10px 30px rgba(0, 0, 0, 0.35), 0 0 20px rgba(237, 192, 101, 0.2)"
+      }
+    },
+    "campus-warm": {
+      "id": "campus-warm",
+      "name_ar": "الرملي الدافئ والمتوسطي",
+      "use_cases": ["جامعات قبرص والبيئة الساحلية", "جامعات كازاخستان والسكن الجامعي", "الحياة والمعيشة والأنشطة الطلابية"],
+      "bg": "#FAF6F0",
+      "card": "#FFFFFF",
+      "text": "#292524",
+      "muted": "#78716C",
+      "primary": "#C2410C",
+      "primary_soft": "rgba(194, 65, 12, 0.14)",
+      "accent": "#0369A1",
+      "dot": "rgba(41, 37, 36, 0.07)",
+      "card_border": "rgba(41, 37, 36, 0.08)",
+      "is_dark": false,
+      "badge": {
+        "bg": "rgba(255, 255, 255, 0.94)",
+        "border": "rgba(194, 65, 12, 0.28)",
+        "shadow": "0 8px 24px rgba(41, 37, 36, 0.08)"
+      }
+    }
+  },
+  "typography": {
+    "heading_font": "Alexandria",
+    "body_font": "IBM Plex Sans Arabic",
+    "ghost_font": "Aref Ruqaa",
+    "direction": "rtl",
+    "heading_weight": 800,
+    "body_weight": 500,
+    "sizes": {
+      "hook_title": 72,
+      "scene_title": 56,
+      "body_text": 42,
+      "badge_text": 28,
+      "subtitle": 34
+    }
+  },
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16",
+    "safe_zones": {
+      "top": 160,
+      "bottom": 320,
+      "left": 64,
+      "right": 64
+    }
+  },
+  "meta_ads_mode": {
+    "description": "قواعد وضع الإعلانات الممولة التلقائي لمدير إعلانات ميتا (Meta Ads Sponsored Mode)",
+    "safe_zones": {
+      "top_forbidden_zone_px": 270,
+      "bottom_forbidden_zone_px": 670,
+      "horizontal_padding_px": 70,
+      "active_zone_y": "270px to 1250px",
+      "rule": "يُحظر وضع أي نص أو لوغو أو زر في أعلى 270px أو أدنى 670px في الفيديوهات الممولة"
+    },
+    "compliance": {
+      "banned_phrases": ["قبول مضمون 100%", "فيزا مضمونة", "بدون أي شروط"],
+      "safe_alternatives": [
+        "نساعدك في تأمين قبولك الجامعي خطوة بخطوة",
+        "خيارات جامعية معتمدة تناسب ملفك ومعدلك"
+      ],
+      "banned_personal_attributes": "مخاطبة المستخدم بصفات سلبية مباشرة (مثل: هل معدلك ضعيف ومحتار؟)",
+      "safe_framing": "صياغة إيجابية شاملة (مثل: تخصصات وخيارات جامعية قوية متاحة لمختلف المعدلات)",
+      "text_overlay_ratio": "أقل من 20% من مساحة الإطار لضمان أقصى وصول (Reach) في مزاد ميتا"
+    },
+    "cta_strategy": {
+      "type": "native_downward_visual_cue",
+      "instruction": "توجيه المشاهد بعبارة وسهم هابط إلى زر الواتساب الأصلي في واجهة ميتا",
+      "recommended_text": "اضغط على زر واتساب بالأسفل وتواصل مع مستشارنا الآن 👇",
+      "ban_long_phone_number": true
+    },
+    "export_standards": {
+      "skill_reference": "reel-export",
+      "codec": "libx264 (H.264 High Profile, CRF 18)",
+      "pixel_format": "yuv420p",
+      "color_matrix": "bt709 (limited range / tv)",
+      "audio_codec": "aac (128k stereo)",
+      "framerate": 30,
+      "resolution": "1080x1920",
+      "faststart": true
+    }
+  },
+  "motion_rhythm": {
+    "style": "Modern Educational Dynamic Motion",
+    "scene_pacing": "Dynamic sync based on voiceover audio word-stamps",
+    "spring_physics": {
+      "damping": 14,
+      "mass": 0.8,
+      "stiffness": 130
+    },
+    "text_reveal_animation": "Word-level stagger (4 frames) with smooth spring scale and subtle slide",
+    "camera_dynamics": "Subtle continuous zoom (1.00 -> 1.05) per scene to maintain engagement without harsh cuts",
+    "visual_cards": "Modern clean white or frosted dark cards with topic-matched high-contrast styling"
+  },
+  "reference_analysis": {
+    "status": "forensic_analysis_complete",
+    "total_references": 24,
+    "source_folder": "assets/references/",
+    "aspect_ratio": "9:16 (720x1280 and 480x864, target Remotion output: 1080x1920 high-res)",
+    "framerate": 30,
+    "duration_stats": {
+      "min_sec": 5.07,
+      "max_sec": 64.77,
+      "mean_sec": 27.94,
+      "median_sec": 20.0,
+      "recommended_reel_duration_sec": "25 - 35 seconds (750 - 1050 frames @ 30fps)"
+    },
+    "shot_pacing": {
+      "archetype_a_ui_flow": "79.2% (19/24 videos) - Continuous UI flow with spring morphs, mean duration 22.15s",
+      "archetype_b_kinetic_montage": "20.8% (5/24 videos) - Rapid cuts (ASL: 2.60s / 78 frames)",
+      "recommended_scene_duration": "2.5s to 4.5s (75 - 135 frames per scene)"
+    },
+    "audio_standards": {
+      "voiceover_presence": "100% Syrian/Levantine white dialect",
+      "bgm_ducking": "-12dB under speech",
+      "target_loudness_lufs": -16.0,
+      "max_peak_db": -1.5
+    },
+    "voice_governance": {
+      "model": "gemini-2.5-pro-preview-tts",
+      "fallback_model": "gemini-3.8-flash-lite-tts",
+      "master_references": {
+        "female_advisor": "assets/brand/voices/approved_female_advisor.mp3",
+        "male_influencer": "assets/brand/voices/approved_male_influencer.mp3"
+      },
+      "approved_voices": {
+        "female_advisor": {
+          "id": "Aoede",
+          "name": "Aoede (Female Syrian Educational Advisor)",
+          "persona": "مستشارة تعليمية سورية شابة، دافئة وواثقة، مناسبة للشروحات والتوجيه الأكاديمي الرصين",
+          "system_instruction": "تحدثي بصوت مستشارة تعليمية سورية شابة، دافئة وواثقة، بلهجة سورية بيضاء طبيعية ومفهومة بدون أي تنوين فصيح. التزمي بنطق حرف القاف بوضوح تام في كلمتي (قُبرص) و(القُبول) وعدم قلبه همزة أبداً، وإبراز التحول الشعوري المناسب لسكربت كل فيديو."
+        },
+        "male_influencer": {
+          "id": "ar-001-commercial-3",
+          "name": "Arabic Commercial 3 (Male Syrian Content Creator & Influencer)",
+          "persona": "صانع محتوى ومستشار تعليمي سوري شاب وحيوي، نبرة تحفيزية إعلانية للخطافات الصادمة والعروض العاجلة",
+          "system_instruction": "تحدث بصوت مستشار تعليمي وصانع محتوى سوري شاب وحيوي، بلهجة سورية بيضاء طبيعية ومفهومة بدون أي تنوين فصيح. التزم بنطق حرف القاف بوضوح تام في كلمتي (قُبرص) و(القُبول) وعدم قلبه همزة، وإبراز التحول الشعوري المناسب لسكربت كل فيديو."
+        }
+      },
+      "mastering_chain": {
+        "warmth_eq": "equalizer=f=150:width_type=h:width=100:g=2",
+        "de_essing_eq": "equalizer=f=6500:width_type=h:width=1500:g=-2.5",
+        "silence_trim": "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+        "loudness_normalization": "loudnorm=I=-16:TP=-1.5",
+        "sample_rate": 44100,
+        "bitrate": "128k"
+      },
+      "auto_selection_rules": {
+        "male_influencer": "إذا كانت فكرة الريلز إعلانية سريعة، قائمة على هوك صادم، عروض عاجلة، أو تحفيز مباشر لاتخاذ إجراء فوري.",
+        "female_advisor": "إذا كانت فكرة الريلز تعليمية، شرح إجراءات وأوراق، نصائح أكاديمية، أو محتوى موجهاً للأهالي والطلاب يتطلب هدوءاً وثقة."
+      }
+    },
+    "blueprint_reference": "workspace/reference_blueprint.json",
+    "notes": "Full forensic analysis completed across all 24 videos. Dynamic palettes, dual brand voice governance, and logo protection rules integrated."
+  }
+}

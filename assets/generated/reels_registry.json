@@ -1,0 +1,39 @@
+{
+  "studio": "Al-Hilal Reels Studio",
+  "schemaVersion": 1,
+  "reels": [
+    {
+      "videoId": "video_01",
+      "status": "rendered",
+      "compositionId": "Video01",
+      "hookNumber": 15,
+      "hookText": "أنت ما بدك معدل أعلى لحتى تفوت طب أو صيدلة؛ بدك تختار البلد والجامعة الصح!",
+      "voicePersona": "female",
+      "voiceName": "Aoede",
+      "voiceFile": "assets/generated/video_01/audio/full_voiceover.mp3",
+      "themePreset": "academic-navy",
+      "musicTrack": "music/advisory_1.mp3",
+      "mediaUsed": [
+        "brand-media/campus_editorial.jpg",
+        "brand-media/astana_bayterek.jpg",
+        "reels/video_01/scene_02_tuition.mp4",
+        "reels/video_01/scene_03_visa.mp4"
+      ],
+      "outputVideo": "assets/generated/video_01/video/final_reel.mp4"
+    },
+    {
+      "videoId": "video_02",
+      "status": "rendered",
+      "compositionId": "Video02",
+      "hookNumber": 21,
+      "hookText": "مفكّر الدراسة برا غالية، أو مستغرب ليش كازاخِستان أَرْخَص؟ طيّب وين الخِدْعَة؟ تعال نِحسِبها سَوا.",
+      "voicePersona": "male",
+      "voiceName": "ar-001-commercial-3",
+      "voiceFile": "assets/generated/video_02/audio/full_voiceover.mp3",
+      "track": "fast_kinetic",
+      "themePreset": "academic-navy",
+      "musicTrack": "music/upbeat_2.mp3",
+      "outputVideo": "assets/generated/video_02/video/final_reel.mp4"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "description": "بنك الوسائط الدائم لشركة الهلال التعليمية — الصور المتكررة ولقطات الشاشة وشعارات الجامعات الموثّقة برخص CC0/Free لاستخدامها عبر staticFile('brand-media/...').",
+  "assets": [
+    {
+      "filename": "campus_editorial.jpg",
+      "staticPath": "brand-media/campus_editorial.jpg",
+      "title": "University Hall, University of Cincinnati, Corryville, Cincinnati, OH",
+      "creator": "w_lemay",
+      "license": "CC0",
+      "width": 768,
+      "height": 1024,
+      "sourceUrl": "https://live.staticflickr.com/7870/46052605314_f9dd9649d5_b.jpg",
+      "landingUrl": "https://www.flickr.com/photos/59081381@N03/46052605314",
+      "usedIn": ["video_01"]
+    },
+    {
+      "filename": "astana_bayterek.jpg",
+      "staticPath": "brand-media/astana_bayterek.jpg",
+      "title": "Bayterek Monument, Astana",
+      "creator": "AlexJLowry",
+      "license": "CC0",
+      "width": 683,
+      "height": 1024,
+      "sourceUrl": "https://live.staticflickr.com/65535/55535024292_877fd2ca10_b.jpg",
+      "landingUrl": "https://www.flickr.com/photos/204940815@N05/55535024292",
+      "usedIn": ["video_01"]
+    }
+  ]
+}

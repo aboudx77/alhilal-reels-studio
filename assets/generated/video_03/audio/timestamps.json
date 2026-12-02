@@ -1,0 +1,1436 @@
+{
+  "audio": "assets/generated/video_03/audio/full_voiceover.mp3",
+  "duration": 48.46,
+  "language": "ar",
+  "words": [
+    {
+      "word": "مع",
+      "start": 0.0,
+      "end": 0.16,
+      "probability": 0.13
+    },
+    {
+      "word": "أولة",
+      "start": 0.16,
+      "end": 0.58,
+      "probability": 0.48
+    },
+    {
+      "word": "خلص",
+      "start": 0.58,
+      "end": 0.92,
+      "probability": 0.83
+    },
+    {
+      "word": "بكلورية",
+      "start": 0.92,
+      "end": 1.52,
+      "probability": 0.67
+    },
+    {
+      "word": "سورية",
+      "start": 1.52,
+      "end": 2.0,
+      "probability": 0.93
+    },
+    {
+      "word": "وضل",
+      "start": 2.0,
+      "end": 2.66,
+      "probability": 0.71
+    },
+    {
+      "word": "محتار",
+      "start": 2.66,
+      "end": 3.08,
+      "probability": 0.82
+    },
+    {
+      "word": "من",
+      "start": 3.08,
+      "end": 3.24,
+      "probability": 0.97
+    },
+    {
+      "word": "وينة",
+      "start": 3.24,
+      "end": 3.6,
+      "probability": 0.74
+    },
+    {
+      "word": "باللش",
+      "start": 3.6,
+      "end": 4.12,
+      "probability": 0.46
+    },
+    {
+      "word": "لا",
+      "start": 4.12,
+      "end": 4.56,
+      "probability": 0.11
+    },
+    {
+      "word": "تشيلهم",
+      "start": 4.56,
+      "end": 5.08,
+      "probability": 0.74
+    },
+    {
+      "word": "لو",
+      "start": 5.08,
+      "end": 5.62,
+      "probability": 0.52
+    },
+    {
+      "word": "كنت",
+      "start": 5.62,
+      "end": 5.9,
+      "probability": 0.82
+    },
+    {
+      "word": "مكانك",
+      "start": 5.9,
+      "end": 6.38,
+      "probability": 0.92
+    },
+    {
+      "word": "اليوم",
+      "start": 6.38,
+      "end": 6.78,
+      "probability": 0.95
+    },
+    {
+      "word": "هي",
+      "start": 6.78,
+      "end": 7.12,
+      "probability": 0.84
+    },
+    {
+      "word": "الأربى",
+      "start": 7.12,
+      "end": 7.54,
+      "probability": 0.52
+    },
+    {
+      "word": "خطوات",
+      "start": 7.54,
+      "end": 8.06,
+      "probability": 0.96
+    },
+    {
+      "word": "بالضبط",
+      "start": 8.06,
+      "end": 8.68,
+      "probability": 0.68
+    },
+    {
+      "word": "اللي",
+      "start": 8.68,
+      "end": 9.04,
+      "probability": 0.56
+    },
+    {
+      "word": "بتاخدك",
+      "start": 9.04,
+      "end": 9.48,
+      "probability": 0.67
+    },
+    {
+      "word": "عجام",
+      "start": 9.48,
+      "end": 9.8,
+      "probability": 0.82
+    },
+    {
+      "word": "عتاك",
+      "start": 9.8,
+      "end": 10.16,
+      "probability": 0.53
+    },
+    {
+      "word": "بكذا",
+      "start": 10.16,
+      "end": 10.46,
+      "probability": 0.62
+    },
+    {
+      "word": "خستان",
+      "start": 10.46,
+      "end": 10.98,
+      "probability": 0.81
+    },
+    {
+      "word": "أول",
+      "start": 11.3,
+      "end": 11.72,
+      "probability": 0.69
+    },
+    {
+      "word": "خطوة",
+      "start": 11.72,
+      "end": 12.2,
+      "probability": 0.91
+    },
+    {
+      "word": "من",
+      "start": 12.2,
+      "end": 12.5,
+      "probability": 0.97
+    },
+    {
+      "word": "جهز",
+      "start": 12.5,
+      "end": 12.88,
+      "probability": 0.83
+    },
+    {
+      "word": "أوراء",
+      "start": 12.88,
+      "end": 13.18,
+      "probability": 0.69
+    },
+    {
+      "word": "كل",
+      "start": 13.18,
+      "end": 13.44,
+      "probability": 0.56
+    },
+    {
+      "word": "أساسية",
+      "start": 13.44,
+      "end": 13.92,
+      "probability": 0.82
+    },
+    {
+      "word": "وبس",
+      "start": 13.92,
+      "end": 14.28,
+      "probability": 0.62
+    },
+    {
+      "word": "شهدت",
+      "start": 14.28,
+      "end": 15.0,
+      "probability": 0.74
+    },
+    {
+      "word": "البكلورية",
+      "start": 15.0,
+      "end": 15.62,
+      "probability": 0.9
+    },
+    {
+      "word": "سورية",
+      "start": 15.62,
+      "end": 16.06,
+      "probability": 0.97
+    },
+    {
+      "word": "وجواز",
+      "start": 16.06,
+      "end": 16.7,
+      "probability": 0.63
+    },
+    {
+      "word": "السفر",
+      "start": 16.7,
+      "end": 17.2,
+      "probability": 0.9
+    },
+    {
+      "word": "وتاني",
+      "start": 17.2,
+      "end": 18.06,
+      "probability": 0.72
+    },
+    {
+      "word": "خطوة",
+      "start": 18.06,
+      "end": 18.42,
+      "probability": 0.99
+    },
+    {
+      "word": "من",
+      "start": 18.42,
+      "end": 18.78,
+      "probability": 0.96
+    },
+    {
+      "word": "أدتم",
+      "start": 18.78,
+      "end": 19.1,
+      "probability": 0.55
+    },
+    {
+      "word": "عجام",
+      "start": 19.1,
+      "end": 19.42,
+      "probability": 0.94
+    },
+    {
+      "word": "على",
+      "start": 19.42,
+      "end": 19.56,
+      "probability": 0.33
+    },
+    {
+      "word": "المناسبة",
+      "start": 19.56,
+      "end": 20.24,
+      "probability": 0.9
+    },
+    {
+      "word": "وبيطلع",
+      "start": 20.24,
+      "end": 20.88,
+      "probability": 0.69
+    },
+    {
+      "word": "القبول",
+      "start": 20.88,
+      "end": 21.28,
+      "probability": 0.92
+    },
+    {
+      "word": "الجامع",
+      "start": 21.28,
+      "end": 21.7,
+      "probability": 0.77
+    },
+    {
+      "word": "الرسمي",
+      "start": 21.7,
+      "end": 22.14,
+      "probability": 0.78
+    },
+    {
+      "word": "باسمك",
+      "start": 22.14,
+      "end": 22.58,
+      "probability": 0.84
+    },
+    {
+      "word": "بكل",
+      "start": 22.58,
+      "end": 23.0,
+      "probability": 0.96
+    },
+    {
+      "word": "سهولي",
+      "start": 23.0,
+      "end": 23.64,
+      "probability": 0.73
+    },
+    {
+      "word": "والخطوة",
+      "start": 24.2,
+      "end": 24.68,
+      "probability": 0.92
+    },
+    {
+      "word": "ثلاث",
+      "start": 24.68,
+      "end": 25.06,
+      "probability": 0.81
+    },
+    {
+      "word": "هي",
+      "start": 25.06,
+      "end": 25.52,
+      "probability": 0.77
+    },
+    {
+      "word": "الأهم",
+      "start": 25.52,
+      "end": 25.9,
+      "probability": 0.85
+    },
+    {
+      "word": "لألب",
+      "start": 25.9,
+      "end": 26.26,
+      "probability": 0.7
+    },
+    {
+      "word": "كل",
+      "start": 26.26,
+      "end": 26.48,
+      "probability": 0.87
+    },
+    {
+      "word": "أمو",
+      "start": 26.48,
+      "end": 26.86,
+      "probability": 0.6
+    },
+    {
+      "word": "أب",
+      "start": 26.86,
+      "end": 27.1,
+      "probability": 0.71
+    },
+    {
+      "word": "من",
+      "start": 27.1,
+      "end": 27.46,
+      "probability": 0.91
+    },
+    {
+      "word": "جهز",
+      "start": 27.46,
+      "end": 27.84,
+      "probability": 0.81
+    },
+    {
+      "word": "معك",
+      "start": 27.84,
+      "end": 28.08,
+      "probability": 0.86
+    },
+    {
+      "word": "ملفيزة",
+      "start": 28.08,
+      "end": 28.66,
+      "probability": 0.76
+    },
+    {
+      "word": "الدراسي",
+      "start": 28.66,
+      "end": 29.12,
+      "probability": 0.9
+    },
+    {
+      "word": "كامل",
+      "start": 29.12,
+      "end": 29.5,
+      "probability": 0.91
+    },
+    {
+      "word": "خطوة",
+      "start": 29.5,
+      "end": 30.1,
+      "probability": 0.89
+    },
+    {
+      "word": "بخطوة",
+      "start": 30.1,
+      "end": 30.56,
+      "probability": 0.93
+    },
+    {
+      "word": "لحتى",
+      "start": 30.56,
+      "end": 31.28,
+      "probability": 0.58
+    },
+    {
+      "word": "تسافر",
+      "start": 31.28,
+      "end": 31.72,
+      "probability": 0.89
+    },
+    {
+      "word": "وانتو",
+      "start": 31.72,
+      "end": 32.34,
+      "probability": 0.47
+    },
+    {
+      "word": "أهلاك",
+      "start": 32.34,
+      "end": 32.66,
+      "probability": 0.82
+    },
+    {
+      "word": "متمائنين",
+      "start": 32.66,
+      "end": 33.2,
+      "probability": 0.73
+    },
+    {
+      "word": "على",
+      "start": 33.2,
+      "end": 33.3,
+      "probability": 0.89
+    },
+    {
+      "word": "الآخر",
+      "start": 33.3,
+      "end": 33.68,
+      "probability": 0.76
+    },
+    {
+      "word": "والأحلى",
+      "start": 33.68,
+      "end": 34.98,
+      "probability": 0.69
+    },
+    {
+      "word": "من",
+      "start": 34.98,
+      "end": 35.14,
+      "probability": 0.99
+    },
+    {
+      "word": "هيك",
+      "start": 35.14,
+      "end": 35.5,
+      "probability": 0.69
+    },
+    {
+      "word": "الخطوة",
+      "start": 35.5,
+      "end": 35.98,
+      "probability": 0.92
+    },
+    {
+      "word": "الرابعة",
+      "start": 35.98,
+      "end": 36.42,
+      "probability": 0.91
+    },
+    {
+      "word": "لما",
+      "start": 36.42,
+      "end": 36.92,
+      "probability": 0.71
+    },
+    {
+      "word": "توصل",
+      "start": 36.92,
+      "end": 37.22,
+      "probability": 0.69
+    },
+    {
+      "word": "بكذا",
+      "start": 37.22,
+      "end": 37.6,
+      "probability": 0.84
+    },
+    {
+      "word": "خستان",
+      "start": 37.6,
+      "end": 38.08,
+      "probability": 0.7
+    },
+    {
+      "word": "فرينا",
+      "start": 38.08,
+      "end": 38.66,
+      "probability": 0.87
+    },
+    {
+      "word": "بستأبلك",
+      "start": 38.66,
+      "end": 39.22,
+      "probability": 0.83
+    },
+    {
+      "word": "من",
+      "start": 39.22,
+      "end": 39.36,
+      "probability": 0.99
+    },
+    {
+      "word": "المطار",
+      "start": 39.36,
+      "end": 39.84,
+      "probability": 0.97
+    },
+    {
+      "word": "وبأمن",
+      "start": 39.84,
+      "end": 40.48,
+      "probability": 0.5
+    },
+    {
+      "word": "لك",
+      "start": 40.48,
+      "end": 40.72,
+      "probability": 0.88
+    },
+    {
+      "word": "السكن",
+      "start": 40.72,
+      "end": 41.02,
+      "probability": 0.62
+    },
+    {
+      "word": "الجامعي",
+      "start": 41.02,
+      "end": 41.58,
+      "probability": 0.87
+    },
+    {
+      "word": "من",
+      "start": 41.58,
+      "end": 41.78,
+      "probability": 0.99
+    },
+    {
+      "word": "أوليوم",
+      "start": 41.78,
+      "end": 42.36,
+      "probability": 0.75
+    },
+    {
+      "word": "شفت",
+      "start": 42.36,
+      "end": 43.52,
+      "probability": 0.78
+    },
+    {
+      "word": "الديش",
+      "start": 43.52,
+      "end": 43.82,
+      "probability": 0.63
+    },
+    {
+      "word": "الموضوع",
+      "start": 43.82,
+      "end": 44.24,
+      "probability": 0.9
+    },
+    {
+      "word": "بسيط",
+      "start": 44.24,
+      "end": 44.72,
+      "probability": 0.78
+    },
+    {
+      "word": "توصل",
+      "start": 44.72,
+      "end": 45.32,
+      "probability": 0.75
+    },
+    {
+      "word": "معنا",
+      "start": 45.32,
+      "end": 45.62,
+      "probability": 0.84
+    },
+    {
+      "word": "هلا",
+      "start": 45.62,
+      "end": 45.82,
+      "probability": 0.61
+    },
+    {
+      "word": "على",
+      "start": 45.82,
+      "end": 46.0,
+      "probability": 0.61
+    },
+    {
+      "word": "الواتساب",
+      "start": 46.0,
+      "end": 46.48,
+      "probability": 0.57
+    },
+    {
+      "word": "وخلينا",
+      "start": 46.48,
+      "end": 47.0,
+      "probability": 0.89
+    },
+    {
+      "word": "نبلش",
+      "start": 47.0,
+      "end": 47.34,
+      "probability": 0.53
+    },
+    {
+      "word": "معك",
+      "start": 47.34,
+      "end": 47.68,
+      "probability": 0.99
+    },
+    {
+      "word": "بأول",
+      "start": 47.68,
+      "end": 48.0,
+      "probability": 0.94
+    },
+    {
+      "word": "خطوة",
+      "start": 48.0,
+      "end": 48.42,
+      "probability": 0.96
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.12,
+      "text": "مع أولة خلص بكلورية سورية وضل محتار من وينة باللش",
+      "words": [
+        {
+          "word": "مع",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.13
+        },
+        {
+          "word": "أولة",
+          "start": 0.16,
+          "end": 0.58,
+          "probability": 0.48
+        },
+        {
+          "word": "خلص",
+          "start": 0.58,
+          "end": 0.92,
+          "probability": 0.83
+        },
+        {
+          "word": "بكلورية",
+          "start": 0.92,
+          "end": 1.52,
+          "probability": 0.67
+        },
+        {
+          "word": "سورية",
+          "start": 1.52,
+          "end": 2.0,
+          "probability": 0.93
+        },
+        {
+          "word": "وضل",
+          "start": 2.0,
+          "end": 2.66,
+          "probability": 0.71
+        },
+        {
+          "word": "محتار",
+          "start": 2.66,
+          "end": 3.08,
+          "probability": 0.82
+        },
+        {
+          "word": "من",
+          "start": 3.08,
+          "end": 3.24,
+          "probability": 0.97
+        },
+        {
+          "word": "وينة",
+          "start": 3.24,
+          "end": 3.6,
+          "probability": 0.74
+        },
+        {
+          "word": "باللش",
+          "start": 3.6,
+          "end": 4.12,
+          "probability": 0.46
+        }
+      ]
+    },
+    {
+      "start": 4.12,
+      "end": 5.08,
+      "text": "لا تشيلهم",
+      "words": [
+        {
+          "word": "لا",
+          "start": 4.12,
+          "end": 4.56,
+          "probability": 0.11
+        },
+        {
+          "word": "تشيلهم",
+          "start": 4.56,
+          "end": 5.08,
+          "probability": 0.74
+        }
+      ]
+    },
+    {
+      "start": 5.08,
+      "end": 8.68,
+      "text": "لو كنت مكانك اليوم هي الأربى خطوات بالضبط",
+      "words": [
+        {
+          "word": "لو",
+          "start": 5.08,
+          "end": 5.62,
+          "probability": 0.52
+        },
+        {
+          "word": "كنت",
+          "start": 5.62,
+          "end": 5.9,
+          "probability": 0.82
+        },
+        {
+          "word": "مكانك",
+          "start": 5.9,
+          "end": 6.38,
+          "probability": 0.92
+        },
+        {
+          "word": "اليوم",
+          "start": 6.38,
+          "end": 6.78,
+          "probability": 0.95
+        },
+        {
+          "word": "هي",
+          "start": 6.78,
+          "end": 7.12,
+          "probability": 0.84
+        },
+        {
+          "word": "الأربى",
+          "start": 7.12,
+          "end": 7.54,
+          "probability": 0.52
+        },
+        {
+          "word": "خطوات",
+          "start": 7.54,
+          "end": 8.06,
+          "probability": 0.96
+        },
+        {
+          "word": "بالضبط",
+          "start": 8.06,
+          "end": 8.68,
+          "probability": 0.68
+        }
+      ]
+    },
+    {
+      "start": 8.68,
+      "end": 10.98,
+      "text": "اللي بتاخدك عجام عتاك بكذا خستان",
+      "words": [
+        {
+          "word": "اللي",
+          "start": 8.68,
+          "end": 9.04,
+          "probability": 0.56
+        },
+        {
+          "word": "بتاخدك",
+          "start": 9.04,
+          "end": 9.48,
+          "probability": 0.67
+        },
+        {
+          "word": "عجام",
+          "start": 9.48,
+          "end": 9.8,
+          "probability": 0.82
+        },
+        {
+          "word": "عتاك",
+          "start": 9.8,
+          "end": 10.16,
+          "probability": 0.53
+        },
+        {
+          "word": "بكذا",
+          "start": 10.16,
+          "end": 10.46,
+          "probability": 0.62
+        },
+        {
+          "word": "خستان",
+          "start": 10.46,
+          "end": 10.98,
+          "probability": 0.81
+        }
+      ]
+    },
+    {
+      "start": 11.52,
+      "end": 14.28,
+      "text": "أول خطوة من جهز أوراء كل أساسية وبس",
+      "words": [
+        {
+          "word": "أول",
+          "start": 11.3,
+          "end": 11.72,
+          "probability": 0.69
+        },
+        {
+          "word": "خطوة",
+          "start": 11.72,
+          "end": 12.2,
+          "probability": 0.91
+        },
+        {
+          "word": "من",
+          "start": 12.2,
+          "end": 12.5,
+          "probability": 0.97
+        },
+        {
+          "word": "جهز",
+          "start": 12.5,
+          "end": 12.88,
+          "probability": 0.83
+        },
+        {
+          "word": "أوراء",
+          "start": 12.88,
+          "end": 13.18,
+          "probability": 0.69
+        },
+        {
+          "word": "كل",
+          "start": 13.18,
+          "end": 13.44,
+          "probability": 0.56
+        },
+        {
+          "word": "أساسية",
+          "start": 13.44,
+          "end": 13.92,
+          "probability": 0.82
+        },
+        {
+          "word": "وبس",
+          "start": 13.92,
+          "end": 14.28,
+          "probability": 0.62
+        }
+      ]
+    },
+    {
+      "start": 14.28,
+      "end": 17.2,
+      "text": "شهدت البكلورية سورية وجواز السفر",
+      "words": [
+        {
+          "word": "شهدت",
+          "start": 14.28,
+          "end": 15.0,
+          "probability": 0.74
+        },
+        {
+          "word": "البكلورية",
+          "start": 15.0,
+          "end": 15.62,
+          "probability": 0.9
+        },
+        {
+          "word": "سورية",
+          "start": 15.62,
+          "end": 16.06,
+          "probability": 0.97
+        },
+        {
+          "word": "وجواز",
+          "start": 16.06,
+          "end": 16.7,
+          "probability": 0.63
+        },
+        {
+          "word": "السفر",
+          "start": 16.7,
+          "end": 17.2,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 20.24,
+      "text": "وتاني خطوة من أدتم عجام على المناسبة",
+      "words": [
+        {
+          "word": "وتاني",
+          "start": 17.2,
+          "end": 18.06,
+          "probability": 0.72
+        },
+        {
+          "word": "خطوة",
+          "start": 18.06,
+          "end": 18.42,
+          "probability": 0.99
+        },
+        {
+          "word": "من",
+          "start": 18.42,
+          "end": 18.78,
+          "probability": 0.96
+        },
+        {
+          "word": "أدتم",
+          "start": 18.78,
+          "end": 19.1,
+          "probability": 0.55
+        },
+        {
+          "word": "عجام",
+          "start": 19.1,
+          "end": 19.42,
+          "probability": 0.94
+        },
+        {
+          "word": "على",
+          "start": 19.42,
+          "end": 19.56,
+          "probability": 0.33
+        },
+        {
+          "word": "المناسبة",
+          "start": 19.56,
+          "end": 20.24,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 20.24,
+      "end": 23.64,
+      "text": "وبيطلع القبول الجامع الرسمي باسمك بكل سهولي",
+      "words": [
+        {
+          "word": "وبيطلع",
+          "start": 20.24,
+          "end": 20.88,
+          "probability": 0.69
+        },
+        {
+          "word": "القبول",
+          "start": 20.88,
+          "end": 21.28,
+          "probability": 0.92
+        },
+        {
+          "word": "الجامع",
+          "start": 21.28,
+          "end": 21.7,
+          "probability": 0.77
+        },
+        {
+          "word": "الرسمي",
+          "start": 21.7,
+          "end": 22.14,
+          "probability": 0.78
+        },
+        {
+          "word": "باسمك",
+          "start": 22.14,
+          "end": 22.58,
+          "probability": 0.84
+        },
+        {
+          "word": "بكل",
+          "start": 22.58,
+          "end": 23.0,
+          "probability": 0.96
+        },
+        {
+          "word": "سهولي",
+          "start": 23.0,
+          "end": 23.64,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 24.2,
+      "end": 27.1,
+      "text": "والخطوة ثلاث هي الأهم لألب كل أمو أب",
+      "words": [
+        {
+          "word": "والخطوة",
+          "start": 24.2,
+          "end": 24.68,
+          "probability": 0.92
+        },
+        {
+          "word": "ثلاث",
+          "start": 24.68,
+          "end": 25.06,
+          "probability": 0.81
+        },
+        {
+          "word": "هي",
+          "start": 25.06,
+          "end": 25.52,
+          "probability": 0.77
+        },
+        {
+          "word": "الأهم",
+          "start": 25.52,
+          "end": 25.9,
+          "probability": 0.85
+        },
+        {
+          "word": "لألب",
+          "start": 25.9,
+          "end": 26.26,
+          "probability": 0.7
+        },
+        {
+          "word": "كل",
+          "start": 26.26,
+          "end": 26.48,
+          "probability": 0.87
+        },
+        {
+          "word": "أمو",
+          "start": 26.48,
+          "end": 26.86,
+          "probability": 0.6
+        },
+        {
+          "word": "أب",
+          "start": 26.86,
+          "end": 27.1,
+          "probability": 0.71
+        }
+      ]
+    },
+    {
+      "start": 27.1,
+      "end": 30.56,
+      "text": "من جهز معك ملفيزة الدراسي كامل خطوة بخطوة",
+      "words": [
+        {
+          "word": "من",
+          "start": 27.1,
+          "end": 27.46,
+          "probability": 0.91
+        },
+        {
+          "word": "جهز",
+          "start": 27.46,
+          "end": 27.84,
+          "probability": 0.81
+        },
+        {
+          "word": "معك",
+          "start": 27.84,
+          "end": 28.08,
+          "probability": 0.86
+        },
+        {
+          "word": "ملفيزة",
+          "start": 28.08,
+          "end": 28.66,
+          "probability": 0.76
+        },
+        {
+          "word": "الدراسي",
+          "start": 28.66,
+          "end": 29.12,
+          "probability": 0.9
+        },
+        {
+          "word": "كامل",
+          "start": 29.12,
+          "end": 29.5,
+          "probability": 0.91
+        },
+        {
+          "word": "خطوة",
+          "start": 29.5,
+          "end": 30.1,
+          "probability": 0.89
+        },
+        {
+          "word": "بخطوة",
+          "start": 30.1,
+          "end": 30.56,
+          "probability": 0.93
+        }
+      ]
+    },
+    {
+      "start": 30.56,
+      "end": 33.68,
+      "text": "لحتى تسافر وانتو أهلاك متمائنين على الآخر",
+      "words": [
+        {
+          "word": "لحتى",
+          "start": 30.56,
+          "end": 31.28,
+          "probability": 0.58
+        },
+        {
+          "word": "تسافر",
+          "start": 31.28,
+          "end": 31.72,
+          "probability": 0.89
+        },
+        {
+          "word": "وانتو",
+          "start": 31.72,
+          "end": 32.34,
+          "probability": 0.47
+        },
+        {
+          "word": "أهلاك",
+          "start": 32.34,
+          "end": 32.66,
+          "probability": 0.82
+        },
+        {
+          "word": "متمائنين",
+          "start": 32.66,
+          "end": 33.2,
+          "probability": 0.73
+        },
+        {
+          "word": "على",
+          "start": 33.2,
+          "end": 33.3,
+          "probability": 0.89
+        },
+        {
+          "word": "الآخر",
+          "start": 33.3,
+          "end": 33.68,
+          "probability": 0.76
+        }
+      ]
+    },
+    {
+      "start": 33.68,
+      "end": 36.42,
+      "text": "والأحلى من هيك الخطوة الرابعة",
+      "words": [
+        {
+          "word": "والأحلى",
+          "start": 33.68,
+          "end": 34.98,
+          "probability": 0.69
+        },
+        {
+          "word": "من",
+          "start": 34.98,
+          "end": 35.14,
+          "probability": 0.99
+        },
+        {
+          "word": "هيك",
+          "start": 35.14,
+          "end": 35.5,
+          "probability": 0.69
+        },
+        {
+          "word": "الخطوة",
+          "start": 35.5,
+          "end": 35.98,
+          "probability": 0.92
+        },
+        {
+          "word": "الرابعة",
+          "start": 35.98,
+          "end": 36.42,
+          "probability": 0.91
+        }
+      ]
+    },
+    {
+      "start": 36.42,
+      "end": 39.84,
+      "text": "لما توصل بكذا خستان فرينا بستأبلك من المطار",
+      "words": [
+        {
+          "word": "لما",
+          "start": 36.42,
+          "end": 36.92,
+          "probability": 0.71
+        },
+        {
+          "word": "توصل",
+          "start": 36.92,
+          "end": 37.22,
+          "probability": 0.69
+        },
+        {
+          "word": "بكذا",
+          "start": 37.22,
+          "end": 37.6,
+          "probability": 0.84
+        },
+        {
+          "word": "خستان",
+          "start": 37.6,
+          "end": 38.08,
+          "probability": 0.7
+        },
+        {
+          "word": "فرينا",
+          "start": 38.08,
+          "end": 38.66,
+          "probability": 0.87
+        },
+        {
+          "word": "بستأبلك",
+          "start": 38.66,
+          "end": 39.22,
+          "probability": 0.83
+        },
+        {
+          "word": "من",
+          "start": 39.22,
+          "end": 39.36,
+          "probability": 0.99
+        },
+        {
+          "word": "المطار",
+          "start": 39.36,
+          "end": 39.84,
+          "probability": 0.97
+        }
+      ]
+    },
+    {
+      "start": 39.84,
+      "end": 42.36,
+      "text": "وبأمن لك السكن الجامعي من أوليوم",
+      "words": [
+        {
+          "word": "وبأمن",
+          "start": 39.84,
+          "end": 40.48,
+          "probability": 0.5
+        },
+        {
+          "word": "لك",
+          "start": 40.48,
+          "end": 40.72,
+          "probability": 0.88
+        },
+        {
+          "word": "السكن",
+          "start": 40.72,
+          "end": 41.02,
+          "probability": 0.62
+        },
+        {
+          "word": "الجامعي",
+          "start": 41.02,
+          "end": 41.58,
+          "probability": 0.87
+        },
+        {
+          "word": "من",
+          "start": 41.58,
+          "end": 41.78,
+          "probability": 0.99
+        },
+        {
+          "word": "أوليوم",
+          "start": 41.78,
+          "end": 42.36,
+          "probability": 0.75
+        }
+      ]
+    },
+    {
+      "start": 42.36,
+      "end": 44.72,
+      "text": "شفت الديش الموضوع بسيط",
+      "words": [
+        {
+          "word": "شفت",
+          "start": 42.36,
+          "end": 43.52,
+          "probability": 0.78
+        },
+        {
+          "word": "الديش",
+          "start": 43.52,
+          "end": 43.82,
+          "probability": 0.63
+        },
+        {
+          "word": "الموضوع",
+          "start": 43.82,
+          "end": 44.24,
+          "probability": 0.9
+        },
+        {
+          "word": "بسيط",
+          "start": 44.24,
+          "end": 44.72,
+          "probability": 0.78
+        }
+      ]
+    },
+    {
+      "start": 44.72,
+      "end": 46.48,
+      "text": "توصل معنا هلا على الواتساب",
+      "words": [
+        {
+          "word": "توصل",
+          "start": 44.72,
+          "end": 45.32,
+          "probability": 0.75
+        },
+        {
+          "word": "معنا",
+          "start": 45.32,
+          "end": 45.62,
+          "probability": 0.84
+        },
+        {
+          "word": "هلا",
+          "start": 45.62,
+          "end": 45.82,
+          "probability": 0.61
+        },
+        {
+          "word": "على",
+          "start": 45.82,
+          "end": 46.0,
+          "probability": 0.61
+        },
+        {
+          "word": "الواتساب",
+          "start": 46.0,
+          "end": 46.48,
+          "probability": 0.57
+        }
+      ]
+    },
+    {
+      "start": 46.48,
+      "end": 48.42,
+      "text": "وخلينا نبلش معك بأول خطوة",
+      "words": [
+        {
+          "word": "وخلينا",
+          "start": 46.48,
+          "end": 47.0,
+          "probability": 0.89
+        },
+        {
+          "word": "نبلش",
+          "start": 47.0,
+          "end": 47.34,
+          "probability": 0.53
+        },
+        {
+          "word": "معك",
+          "start": 47.34,
+          "end": 47.68,
+          "probability": 0.99
+        },
+        {
+          "word": "بأول",
+          "start": 47.68,
+          "end": 48.0,
+          "probability": 0.94
+        },
+        {
+          "word": "خطوة",
+          "start": 48.0,
+          "end": 48.42,
+          "probability": 0.96
+        }
+      ]
+    }
+  ]
+}

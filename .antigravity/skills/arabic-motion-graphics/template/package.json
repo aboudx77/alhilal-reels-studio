@@ -1,0 +1,25 @@
+{
+  "name": "arabic-motion-template",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Main out/video.mp4",
+    "still": "remotion still Main out/preview.png --frame=30",
+    "editor": "node editor/build.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.529",
+    "lucide": "^0.460.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.529",
+    "@remotion/player": "4.0.529",
+    "@remotion/media": "4.0.529",
+    "@remotion/web-renderer": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4",
+    "esbuild": "0.23.1"
+  }
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "filename": "ov_soft_pop_1.mp3",
+    "category": "soft_pop",
+    "title": "LL-Q652 (ita)-XANA000-soft pop",
+    "creator": "Speaker: XANA000 Recorder: XANA000",
+    "license": "CC0",
+    "source_url": "https://commons.wikimedia.org/w/index.php?curid=133391270",
+    "audio_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/LL-Q652_%28ita%29-XANA000-soft_pop.wav",
+    "duration_sec": 1.22
+  },
+  {
+    "filename": "ov_soft_pop_2.mp3",
+    "category": "soft_pop",
+    "title": "3 Popping Pops",
+    "creator": "wubitog",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/wubitog/sounds/188381",
+    "audio_url": "https://cdn.freesound.org/previews/188/188381_3501487-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_ui_click_1.mp3",
+    "category": "ui_click",
+    "title": "Mouse click sounds",
+    "creator": "Masgame",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/Masgame/sounds/347544",
+    "audio_url": "https://cdn.freesound.org/previews/347/347544_5662401-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_ui_click_2.mp3",
+    "category": "ui_click",
+    "title": "mouse clicks",
+    "creator": "chestnutjam",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/chestnutjam/sounds/399443",
+    "audio_url": "https://cdn.freesound.org/previews/399/399443_2955613-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_deep_impact_1.mp3",
+    "category": "deep_impact",
+    "title": "Deep Impact",
+    "creator": "Poligonstudio",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/Poligonstudio/sounds/441593",
+    "audio_url": "https://cdn.freesound.org/previews/441/441593_7383104-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_deep_impact_2.mp3",
+    "category": "deep_impact",
+    "title": "distant explosion.wav",
+    "creator": "rcarpo",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/rcarpo/sounds/275196",
+    "audio_url": "https://cdn.freesound.org/previews/275/275196_4838986-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_notification_chime_1.mp3",
+    "category": "notification_chime",
+    "title": "Chime Notification",
+    "creator": "Jofae",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/Jofae/sounds/380482",
+    "audio_url": "https://cdn.freesound.org/previews/380/380482_6512973-hq.mp3",
+    "duration_sec": 0.32
+  },
+  {
+    "filename": "ov_notification_chime_2.mp3",
+    "category": "notification_chime",
+    "title": "Notification.wav",
+    "creator": "finn.appleton",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/finn.appleton/sounds/560880",
+    "audio_url": "https://cdn.freesound.org/previews/560/560880_7083634-hq.mp3",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_whoosh_1.mp3",
+    "category": "whoosh",
+    "title": "air show flyby 2007-08-18.wav",
+    "creator": "xyzr_kx",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/xyzr_kx/sounds/40625",
+    "duration_sec": 2.0
+  },
+  {
+    "filename": "ov_whoosh_2.mp3",
+    "category": "whoosh",
+    "title": "Fairy FlyBy 2.aif",
+    "creator": "timgormly",
+    "license": "CC0",
+    "source_url": "https://freesound.org/people/timgormly/sounds/148047",
+    "duration_sec": 2.0
+  }
+]

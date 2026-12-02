@@ -1,0 +1,379 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "missing_gsap_script",
+        "severity": "error",
+        "message": "Composition uses GSAP but no GSAP script is loaded. The animation will not run.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add <script src=\"https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js\"></script> before your animation script."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#card-pharmacy\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#card-pharmacy",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\compositions\\video01-scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 3.85s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"#card-dentistry\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#card-dentistry",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\compositions\\video01-scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 4.25s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#price-pharmacy\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#price-pharmacy",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\compositions\\video01-scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 6.05s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "3 tl.fromTo() calls target \"proxy (unresolved DOM association)\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "proxy (unresolved DOM association)",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\compositions\\video01-scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 6.45s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      },
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "2 tl.fromTo() calls target \"#price-dentistry\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "#price-dentistry",
+        "dataAttributes": {},
+        "sourceFile": "D:\\AlHilal-Reels-Studio\\hyperframes\\compositions\\video01-scene02.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 7.85s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      }
+    ],
+    "filesScanned": 2
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "page_error",
+        "severity": "error",
+        "message": "Cannot read properties of undefined (reading 'timeline')",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "13.14",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "p.eyebrow-text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/video01-scene02.html",
+        "bbox": {
+          "x": 534.17,
+          "y": 276,
+          "width": 305.83,
+          "height": 42
+        },
+        "time": 0,
+        "rect": {
+          "left": 534.17,
+          "top": 276,
+          "right": 840,
+          "bottom": 318,
+          "width": 305.83,
+          "height": 42
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "الدراسة الطبية في كازاخستان",
+        "message": "<p> \"الدراسة الطبية في كازاخستان\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0,
+        "lastSeen": 12.8,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          0,
+          2.2,
+          6.9,
+          9.1,
+          11.6,
+          12.8
+        ]
+      },
+      {
+        "selector": "#s2-title",
+        "dataAttributes": {},
+        "sourceFile": "compositions/video01-scene02.html",
+        "bbox": {
+          "x": 233.78,
+          "y": 343,
+          "width": 656.22,
+          "height": 66
+        },
+        "time": 0,
+        "rect": {
+          "left": 233.78,
+          "top": 343,
+          "right": 890,
+          "bottom": 409,
+          "width": 656.22,
+          "height": 66
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "جامعات معترف بها دولياً",
+        "message": "<h1> \"جامعات معترف بها دولياً\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0,
+        "lastSeen": 12.8,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          0,
+          2.2,
+          6.9,
+          9.1,
+          11.6,
+          12.8
+        ]
+      },
+      {
+        "selector": "#s2-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/video01-scene02.html",
+        "bbox": {
+          "x": 427.66,
+          "y": 423.95,
+          "width": 462.34,
+          "height": 45
+        },
+        "time": 0,
+        "rect": {
+          "left": 427.66,
+          "top": 423.95,
+          "right": 890,
+          "bottom": 468.95,
+          "width": 462.34,
+          "height": 45
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "مقارنة الأقساط السنوية الواضحة بالدولار",
+        "message": "<p> \"مقارنة الأقساط السنوية الواضحة بالدولار\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0,
+        "lastSeen": 12.8,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          0,
+          2.2,
+          6.9,
+          9.1,
+          11.6,
+          12.8
+        ]
+      }
+    ],
+    "duration": 13.14,
+    "samples": [
+      0,
+      2.2,
+      6.9,
+      9.1,
+      11.6,
+      12.8
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0,
+      2.2,
+      6.9,
+      9.1,
+      12.8
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 10.14 s (0.00–10.14 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "seconds": 10.14,
+        "floorSeconds": 3,
+        "until": 10.14
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000011,
+    "samples": 106
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": true,
+    "files": [
+      ".hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\frame-00-at-0.0s.png",
+      ".hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\frame-01-at-2.2s.png",
+      ".hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\frame-02-at-6.9s.png",
+      ".hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\frame-03-at-9.1s.png",
+      ".hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\frame-04-at-12.8s.png"
+    ],
+    "times": [
+      0,
+      2.2,
+      6.9,
+      9.1,
+      12.8
+    ],
+    "findingFiles": [
+      "D:\\AlHilal-Reels-Studio\\hyperframes\\.hyperframes\\artifacts\\snapshots\\81740ed8-ff08-4bbd-ab54-74e4aa0defd3\\finding-00-page_error.png"
+    ]
+  }
+}

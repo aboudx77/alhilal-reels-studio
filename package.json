@@ -1,0 +1,51 @@
+{
+  "name": "alhilal-reels-studio",
+  "private": true,
+  "scripts": {
+    "dev": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& set REMOTION_CACHE_DIR=%CD%\\.cache\\tmp&& remotion studio\"",
+    "studio": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& set REMOTION_CACHE_DIR=%CD%\\.cache\\tmp&& remotion studio\"",
+    "start": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& set REMOTION_CACHE_DIR=%CD%\\.cache\\tmp&& remotion studio\"",
+    "render": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& set REMOTION_CACHE_DIR=%CD%\\.cache\\tmp&& remotion render StudioTemplate assets/generated/studio_template/final_reel.mp4\"",
+    "still": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& set REMOTION_CACHE_DIR=%CD%\\.cache\\tmp&& remotion still StudioTemplate .cache/tmp/preview.png --frame=15\"",
+    "typecheck": "tsc --noEmit",
+    "mc:typecheck": "tsc -p motion-canvas/tsconfig.json --noEmit",
+    "hf:lint": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& hyperframes lint hyperframes\"",
+    "hf:check": "cmd /c \"set TEMP=%CD%\\.cache\\tmp&& set TMP=%CD%\\.cache\\tmp&& hyperframes check hyperframes --json\"",
+    "hf:export": "powershell -ExecutionPolicy Bypass -File scripts/export_hyperframes.ps1",
+    "vo": "python scripts/voiceover.py",
+    "timestamps": "python scripts/extract_whisper_timestamps.py",
+    "reel:preview": "powershell -ExecutionPolicy Bypass -File scripts/render.ps1 -Preview",
+    "reel:render": "powershell -ExecutionPolicy Bypass -File scripts/render.ps1"
+  },
+  "dependencies": {
+    "@mojs/core": "^1.3.0",
+    "@motion-canvas/2d": "^3.17.2",
+    "@motion-canvas/core": "^3.17.2",
+    "@remotion/cli": "^4.0.529",
+    "@remotion/google-fonts": "4.0.529",
+    "@remotion/media": "^4.0.529",
+    "@remotion/motion-blur": "4.0.529",
+    "@remotion/player": "^4.0.529",
+    "@remotion/web-renderer": "^4.0.529",
+    "@types/animejs": "^3.1.13",
+    "@types/three": "^0.187.0",
+    "animejs": "^4.5.0",
+    "gsap": "^3.15.1",
+    "hyperframes": "^0.9.80",
+    "lucide": "^0.460.0",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.529",
+    "roughjs": "^4.6.6",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.7",
+    "esbuild": "^0.23.1",
+    "qrcode": "^1.5.4",
+    "typescript": "^5.5.4"
+  }
+}

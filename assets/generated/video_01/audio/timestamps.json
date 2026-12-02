@@ -1,0 +1,921 @@
+{
+  "audio": "assets/generated/video_01/audio/full_voiceover.mp3",
+  "duration": 38.28,
+  "language": "ar",
+  "words": [
+    {
+      "word": "انت",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.59
+    },
+    {
+      "word": "ما",
+      "start": 0.32,
+      "end": 0.54,
+      "probability": 0.62
+    },
+    {
+      "word": "بدك",
+      "start": 0.54,
+      "end": 0.88,
+      "probability": 0.91
+    },
+    {
+      "word": "معدل",
+      "start": 0.88,
+      "end": 1.34,
+      "probability": 0.83
+    },
+    {
+      "word": "اعلى",
+      "start": 1.34,
+      "end": 1.74,
+      "probability": 0.69
+    },
+    {
+      "word": "لحتى",
+      "start": 1.74,
+      "end": 2.1,
+      "probability": 0.55
+    },
+    {
+      "word": "تدفوط",
+      "start": 2.1,
+      "end": 2.46,
+      "probability": 0.71
+    },
+    {
+      "word": "طب",
+      "start": 2.46,
+      "end": 2.7,
+      "probability": 0.96
+    },
+    {
+      "word": "أو",
+      "start": 2.7,
+      "end": 2.84,
+      "probability": 0.28
+    },
+    {
+      "word": "صيدلة",
+      "start": 2.84,
+      "end": 3.3,
+      "probability": 0.8
+    },
+    {
+      "word": "بدك",
+      "start": 3.3,
+      "end": 3.96,
+      "probability": 0.73
+    },
+    {
+      "word": "تختار",
+      "start": 3.96,
+      "end": 4.42,
+      "probability": 0.94
+    },
+    {
+      "word": "البلد",
+      "start": 4.42,
+      "end": 4.88,
+      "probability": 0.98
+    },
+    {
+      "word": "والجامعة",
+      "start": 4.88,
+      "end": 5.5,
+      "probability": 0.91
+    },
+    {
+      "word": "الصح",
+      "start": 5.5,
+      "end": 5.86,
+      "probability": 0.96
+    },
+    {
+      "word": "بكازاخستان",
+      "start": 6.5,
+      "end": 7.4,
+      "probability": 0.62
+    },
+    {
+      "word": "عندك",
+      "start": 7.4,
+      "end": 7.94,
+      "probability": 0.93
+    },
+    {
+      "word": "جامعات",
+      "start": 7.94,
+      "end": 8.4,
+      "probability": 0.91
+    },
+    {
+      "word": "معتمدي",
+      "start": 8.4,
+      "end": 8.92,
+      "probability": 0.72
+    },
+    {
+      "word": "بشكل",
+      "start": 8.92,
+      "end": 9.36,
+      "probability": 0.99
+    },
+    {
+      "word": "دولي",
+      "start": 9.36,
+      "end": 10.02,
+      "probability": 0.92
+    },
+    {
+      "word": "وبأقصات",
+      "start": 10.02,
+      "end": 10.7,
+      "probability": 0.85
+    },
+    {
+      "word": "سنوية",
+      "start": 10.7,
+      "end": 11.18,
+      "probability": 0.97
+    },
+    {
+      "word": "واضحة",
+      "start": 11.18,
+      "end": 12.18,
+      "probability": 0.96
+    },
+    {
+      "word": "الصيدلة",
+      "start": 12.18,
+      "end": 12.8,
+      "probability": 0.94
+    },
+    {
+      "word": "1600",
+      "start": 12.8,
+      "end": 13.5,
+      "probability": 0.99
+    },
+    {
+      "word": "دولار",
+      "start": 13.5,
+      "end": 13.96,
+      "probability": 0.93
+    },
+    {
+      "word": "طب",
+      "start": 13.96,
+      "end": 14.42,
+      "probability": 0.97
+    },
+    {
+      "word": "الأسنان",
+      "start": 14.42,
+      "end": 14.92,
+      "probability": 0.83
+    },
+    {
+      "word": "1750",
+      "start": 14.92,
+      "end": 15.66,
+      "probability": 0.99
+    },
+    {
+      "word": "والطب",
+      "start": 16.5,
+      "end": 16.98,
+      "probability": 0.86
+    },
+    {
+      "word": "البشري",
+      "start": 16.98,
+      "end": 17.38,
+      "probability": 0.71
+    },
+    {
+      "word": "2082",
+      "start": 17.38,
+      "end": 18.66,
+      "probability": 0.99
+    },
+    {
+      "word": "دولار",
+      "start": 18.66,
+      "end": 19.32,
+      "probability": 0.99
+    },
+    {
+      "word": "والأهم",
+      "start": 19.32,
+      "end": 20.12,
+      "probability": 0.92
+    },
+    {
+      "word": "للأهل",
+      "start": 20.12,
+      "end": 20.66,
+      "probability": 0.75
+    },
+    {
+      "word": "بشركة",
+      "start": 20.66,
+      "end": 21.48,
+      "probability": 0.93
+    },
+    {
+      "word": "الهلال",
+      "start": 21.48,
+      "end": 21.86,
+      "probability": 0.93
+    },
+    {
+      "word": "التعليمية",
+      "start": 21.86,
+      "end": 22.54,
+      "probability": 0.96
+    },
+    {
+      "word": "منجهز",
+      "start": 22.54,
+      "end": 23.3,
+      "probability": 0.84
+    },
+    {
+      "word": "معك",
+      "start": 23.3,
+      "end": 23.62,
+      "probability": 0.79
+    },
+    {
+      "word": "ملف",
+      "start": 23.62,
+      "end": 23.84,
+      "probability": 0.85
+    },
+    {
+      "word": "تأشيرة",
+      "start": 23.84,
+      "end": 24.34,
+      "probability": 0.92
+    },
+    {
+      "word": "الدراسة",
+      "start": 24.34,
+      "end": 24.92,
+      "probability": 0.97
+    },
+    {
+      "word": "بكازاخستان",
+      "start": 24.92,
+      "end": 25.7,
+      "probability": 0.97
+    },
+    {
+      "word": "خطوة",
+      "start": 25.7,
+      "end": 26.14,
+      "probability": 0.89
+    },
+    {
+      "word": "بخطوة",
+      "start": 26.14,
+      "end": 26.66,
+      "probability": 0.99
+    },
+    {
+      "word": "مدعوم",
+      "start": 26.66,
+      "end": 27.48,
+      "probability": 0.89
+    },
+    {
+      "word": "بتجارب",
+      "start": 27.48,
+      "end": 28.04,
+      "probability": 0.95
+    },
+    {
+      "word": "حقيقية",
+      "start": 28.04,
+      "end": 28.64,
+      "probability": 0.91
+    },
+    {
+      "word": "لطلاب",
+      "start": 28.64,
+      "end": 29.14,
+      "probability": 0.95
+    },
+    {
+      "word": "سافر",
+      "start": 29.14,
+      "end": 29.56,
+      "probability": 0.87
+    },
+    {
+      "word": "وبلش",
+      "start": 29.56,
+      "end": 30.32,
+      "probability": 0.63
+    },
+    {
+      "word": "بيراسة",
+      "start": 30.32,
+      "end": 30.84,
+      "probability": 0.79
+    },
+    {
+      "word": "بإشرفنا",
+      "start": 30.84,
+      "end": 31.74,
+      "probability": 0.89
+    },
+    {
+      "word": "أحجز",
+      "start": 31.74,
+      "end": 32.58,
+      "probability": 0.88
+    },
+    {
+      "word": "مقعدك",
+      "start": 32.58,
+      "end": 33.06,
+      "probability": 0.93
+    },
+    {
+      "word": "الآن",
+      "start": 33.06,
+      "end": 33.42,
+      "probability": 0.92
+    },
+    {
+      "word": "وتواصل",
+      "start": 33.42,
+      "end": 33.88,
+      "probability": 0.91
+    },
+    {
+      "word": "معنا",
+      "start": 33.88,
+      "end": 34.14,
+      "probability": 0.92
+    },
+    {
+      "word": "على",
+      "start": 34.14,
+      "end": 34.3,
+      "probability": 0.99
+    },
+    {
+      "word": "الواتساب",
+      "start": 34.3,
+      "end": 34.88,
+      "probability": 0.9
+    },
+    {
+      "word": "أو",
+      "start": 34.88,
+      "end": 35.34,
+      "probability": 0.89
+    },
+    {
+      "word": "كتب",
+      "start": 35.34,
+      "end": 35.64,
+      "probability": 0.78
+    },
+    {
+      "word": "تخصصك",
+      "start": 35.64,
+      "end": 36.18,
+      "probability": 0.96
+    },
+    {
+      "word": "بالتعليقات",
+      "start": 36.18,
+      "end": 36.86,
+      "probability": 0.98
+    },
+    {
+      "word": "لنساعدك",
+      "start": 36.86,
+      "end": 37.46,
+      "probability": 0.96
+    },
+    {
+      "word": "بأول",
+      "start": 37.46,
+      "end": 37.86,
+      "probability": 0.94
+    },
+    {
+      "word": "خطوة",
+      "start": 37.86,
+      "end": 38.24,
+      "probability": 0.89
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.3,
+      "text": "انت ما بدك معدل اعلى لحتى تدفوط طب أو صيدلة",
+      "words": [
+        {
+          "word": "انت",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.59
+        },
+        {
+          "word": "ما",
+          "start": 0.32,
+          "end": 0.54,
+          "probability": 0.62
+        },
+        {
+          "word": "بدك",
+          "start": 0.54,
+          "end": 0.88,
+          "probability": 0.91
+        },
+        {
+          "word": "معدل",
+          "start": 0.88,
+          "end": 1.34,
+          "probability": 0.83
+        },
+        {
+          "word": "اعلى",
+          "start": 1.34,
+          "end": 1.74,
+          "probability": 0.69
+        },
+        {
+          "word": "لحتى",
+          "start": 1.74,
+          "end": 2.1,
+          "probability": 0.55
+        },
+        {
+          "word": "تدفوط",
+          "start": 2.1,
+          "end": 2.46,
+          "probability": 0.71
+        },
+        {
+          "word": "طب",
+          "start": 2.46,
+          "end": 2.7,
+          "probability": 0.96
+        },
+        {
+          "word": "أو",
+          "start": 2.7,
+          "end": 2.84,
+          "probability": 0.28
+        },
+        {
+          "word": "صيدلة",
+          "start": 2.84,
+          "end": 3.3,
+          "probability": 0.8
+        }
+      ]
+    },
+    {
+      "start": 3.3,
+      "end": 5.86,
+      "text": "بدك تختار البلد والجامعة الصح",
+      "words": [
+        {
+          "word": "بدك",
+          "start": 3.3,
+          "end": 3.96,
+          "probability": 0.73
+        },
+        {
+          "word": "تختار",
+          "start": 3.96,
+          "end": 4.42,
+          "probability": 0.94
+        },
+        {
+          "word": "البلد",
+          "start": 4.42,
+          "end": 4.88,
+          "probability": 0.98
+        },
+        {
+          "word": "والجامعة",
+          "start": 4.88,
+          "end": 5.5,
+          "probability": 0.91
+        },
+        {
+          "word": "الصح",
+          "start": 5.5,
+          "end": 5.86,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 6.5,
+      "end": 10.02,
+      "text": "بكازاخستان عندك جامعات معتمدي بشكل دولي",
+      "words": [
+        {
+          "word": "بكازاخستان",
+          "start": 6.5,
+          "end": 7.4,
+          "probability": 0.62
+        },
+        {
+          "word": "عندك",
+          "start": 7.4,
+          "end": 7.94,
+          "probability": 0.93
+        },
+        {
+          "word": "جامعات",
+          "start": 7.94,
+          "end": 8.4,
+          "probability": 0.91
+        },
+        {
+          "word": "معتمدي",
+          "start": 8.4,
+          "end": 8.92,
+          "probability": 0.72
+        },
+        {
+          "word": "بشكل",
+          "start": 8.92,
+          "end": 9.36,
+          "probability": 0.99
+        },
+        {
+          "word": "دولي",
+          "start": 9.36,
+          "end": 10.02,
+          "probability": 0.92
+        }
+      ]
+    },
+    {
+      "start": 10.02,
+      "end": 12.18,
+      "text": "وبأقصات سنوية واضحة",
+      "words": [
+        {
+          "word": "وبأقصات",
+          "start": 10.02,
+          "end": 10.7,
+          "probability": 0.85
+        },
+        {
+          "word": "سنوية",
+          "start": 10.7,
+          "end": 11.18,
+          "probability": 0.97
+        },
+        {
+          "word": "واضحة",
+          "start": 11.18,
+          "end": 12.18,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 12.18,
+      "end": 13.96,
+      "text": "الصيدلة ب1,600 دولار",
+      "words": [
+        {
+          "word": "الصيدلة",
+          "start": 12.18,
+          "end": 12.8,
+          "probability": 0.94
+        },
+        {
+          "word": "1600",
+          "start": 12.8,
+          "end": 13.5,
+          "probability": 0.99
+        },
+        {
+          "word": "دولار",
+          "start": 13.5,
+          "end": 13.96,
+          "probability": 0.93
+        }
+      ]
+    },
+    {
+      "start": 13.96,
+      "end": 15.66,
+      "text": "طب الأسنان 1750",
+      "words": [
+        {
+          "word": "طب",
+          "start": 13.96,
+          "end": 14.42,
+          "probability": 0.97
+        },
+        {
+          "word": "الأسنان",
+          "start": 14.42,
+          "end": 14.92,
+          "probability": 0.83
+        },
+        {
+          "word": "1750",
+          "start": 14.92,
+          "end": 15.66,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 16.5,
+      "end": 19.32,
+      "text": "والطب البشري 2082 دولار",
+      "words": [
+        {
+          "word": "والطب",
+          "start": 16.5,
+          "end": 16.98,
+          "probability": 0.86
+        },
+        {
+          "word": "البشري",
+          "start": 16.98,
+          "end": 17.38,
+          "probability": 0.71
+        },
+        {
+          "word": "2082",
+          "start": 17.38,
+          "end": 18.66,
+          "probability": 0.99
+        },
+        {
+          "word": "دولار",
+          "start": 18.66,
+          "end": 19.32,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 19.32,
+      "end": 22.54,
+      "text": "والأهم للأهل بشركة الهلال التعليمية",
+      "words": [
+        {
+          "word": "والأهم",
+          "start": 19.32,
+          "end": 20.12,
+          "probability": 0.92
+        },
+        {
+          "word": "للأهل",
+          "start": 20.12,
+          "end": 20.66,
+          "probability": 0.75
+        },
+        {
+          "word": "بشركة",
+          "start": 20.66,
+          "end": 21.48,
+          "probability": 0.93
+        },
+        {
+          "word": "الهلال",
+          "start": 21.48,
+          "end": 21.86,
+          "probability": 0.93
+        },
+        {
+          "word": "التعليمية",
+          "start": 21.86,
+          "end": 22.54,
+          "probability": 0.96
+        }
+      ]
+    },
+    {
+      "start": 22.54,
+      "end": 26.66,
+      "text": "منجهز معك ملف تأشيرة الدراسة بكازاخستان خطوة بخطوة",
+      "words": [
+        {
+          "word": "منجهز",
+          "start": 22.54,
+          "end": 23.3,
+          "probability": 0.84
+        },
+        {
+          "word": "معك",
+          "start": 23.3,
+          "end": 23.62,
+          "probability": 0.79
+        },
+        {
+          "word": "ملف",
+          "start": 23.62,
+          "end": 23.84,
+          "probability": 0.85
+        },
+        {
+          "word": "تأشيرة",
+          "start": 23.84,
+          "end": 24.34,
+          "probability": 0.92
+        },
+        {
+          "word": "الدراسة",
+          "start": 24.34,
+          "end": 24.92,
+          "probability": 0.97
+        },
+        {
+          "word": "بكازاخستان",
+          "start": 24.92,
+          "end": 25.7,
+          "probability": 0.97
+        },
+        {
+          "word": "خطوة",
+          "start": 25.7,
+          "end": 26.14,
+          "probability": 0.89
+        },
+        {
+          "word": "بخطوة",
+          "start": 26.14,
+          "end": 26.66,
+          "probability": 0.99
+        }
+      ]
+    },
+    {
+      "start": 26.66,
+      "end": 31.74,
+      "text": "مدعوم بتجارب حقيقية لطلاب سافر وبلش بيراسة بإشرفنا",
+      "words": [
+        {
+          "word": "مدعوم",
+          "start": 26.66,
+          "end": 27.48,
+          "probability": 0.89
+        },
+        {
+          "word": "بتجارب",
+          "start": 27.48,
+          "end": 28.04,
+          "probability": 0.95
+        },
+        {
+          "word": "حقيقية",
+          "start": 28.04,
+          "end": 28.64,
+          "probability": 0.91
+        },
+        {
+          "word": "لطلاب",
+          "start": 28.64,
+          "end": 29.14,
+          "probability": 0.95
+        },
+        {
+          "word": "سافر",
+          "start": 29.14,
+          "end": 29.56,
+          "probability": 0.87
+        },
+        {
+          "word": "وبلش",
+          "start": 29.56,
+          "end": 30.32,
+          "probability": 0.63
+        },
+        {
+          "word": "بيراسة",
+          "start": 30.32,
+          "end": 30.84,
+          "probability": 0.79
+        },
+        {
+          "word": "بإشرفنا",
+          "start": 30.84,
+          "end": 31.74,
+          "probability": 0.89
+        }
+      ]
+    },
+    {
+      "start": 31.74,
+      "end": 34.88,
+      "text": "أحجز مقعدك الآن وتواصل معنا على الواتساب",
+      "words": [
+        {
+          "word": "أحجز",
+          "start": 31.74,
+          "end": 32.58,
+          "probability": 0.88
+        },
+        {
+          "word": "مقعدك",
+          "start": 32.58,
+          "end": 33.06,
+          "probability": 0.93
+        },
+        {
+          "word": "الآن",
+          "start": 33.06,
+          "end": 33.42,
+          "probability": 0.92
+        },
+        {
+          "word": "وتواصل",
+          "start": 33.42,
+          "end": 33.88,
+          "probability": 0.91
+        },
+        {
+          "word": "معنا",
+          "start": 33.88,
+          "end": 34.14,
+          "probability": 0.92
+        },
+        {
+          "word": "على",
+          "start": 34.14,
+          "end": 34.3,
+          "probability": 0.99
+        },
+        {
+          "word": "الواتساب",
+          "start": 34.3,
+          "end": 34.88,
+          "probability": 0.9
+        }
+      ]
+    },
+    {
+      "start": 34.88,
+      "end": 38.24,
+      "text": "أو كتب تخصصك بالتعليقات لنساعدك بأول خطوة",
+      "words": [
+        {
+          "word": "أو",
+          "start": 34.88,
+          "end": 35.34,
+          "probability": 0.89
+        },
+        {
+          "word": "كتب",
+          "start": 35.34,
+          "end": 35.64,
+          "probability": 0.78
+        },
+        {
+          "word": "تخصصك",
+          "start": 35.64,
+          "end": 36.18,
+          "probability": 0.96
+        },
+        {
+          "word": "بالتعليقات",
+          "start": 36.18,
+          "end": 36.86,
+          "probability": 0.98
+        },
+        {
+          "word": "لنساعدك",
+          "start": 36.86,
+          "end": 37.46,
+          "probability": 0.96
+        },
+        {
+          "word": "بأول",
+          "start": 37.46,
+          "end": 37.86,
+          "probability": 0.94
+        },
+        {
+          "word": "خطوة",
+          "start": 37.86,
+          "end": 38.24,
+          "probability": 0.89
+        }
+      ]
+    }
+  ]
+}

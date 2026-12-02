@@ -1,0 +1,1163 @@
+{
+  "audio": "assets/generated/video_02/audio/full_voiceover.mp3",
+  "duration": 41.87,
+  "language": "ar",
+  "words": [
+    {
+      "word": "ان",
+      "start": 0.0,
+      "end": 0.08,
+      "probability": 0.06
+    },
+    {
+      "word": "فكرة",
+      "start": 0.08,
+      "end": 0.42,
+      "probability": 0.56
+    },
+    {
+      "word": "الدراسة",
+      "start": 0.42,
+      "end": 0.86,
+      "probability": 0.77
+    },
+    {
+      "word": "برغالية",
+      "start": 0.86,
+      "end": 1.44,
+      "probability": 0.87
+    },
+    {
+      "word": "أو",
+      "start": 1.44,
+      "end": 1.84,
+      "probability": 0.44
+    },
+    {
+      "word": "مستغرب",
+      "start": 1.84,
+      "end": 2.36,
+      "probability": 0.8
+    },
+    {
+      "word": "لشكزة",
+      "start": 2.36,
+      "end": 2.84,
+      "probability": 0.66
+    },
+    {
+      "word": "خستان",
+      "start": 2.84,
+      "end": 3.18,
+      "probability": 0.82
+    },
+    {
+      "word": "الخاصة",
+      "start": 3.18,
+      "end": 4.0,
+      "probability": 0.57
+    },
+    {
+      "word": "طيب",
+      "start": 4.0,
+      "end": 4.46,
+      "probability": 0.76
+    },
+    {
+      "word": "وين",
+      "start": 4.46,
+      "end": 4.82,
+      "probability": 0.6
+    },
+    {
+      "word": "الخدعة؟",
+      "start": 4.82,
+      "end": 5.7,
+      "probability": 0.55
+    },
+    {
+      "word": "تعال",
+      "start": 5.7,
+      "end": 5.96,
+      "probability": 0.91
+    },
+    {
+      "word": "نحسب",
+      "start": 5.96,
+      "end": 6.2,
+      "probability": 0.76
+    },
+    {
+      "word": "سواء",
+      "start": 6.2,
+      "end": 6.54,
+      "probability": 0.48
+    },
+    {
+      "word": "ما",
+      "start": 6.54,
+      "end": 7.54,
+      "probability": 0.37
+    },
+    {
+      "word": "في",
+      "start": 7.54,
+      "end": 7.7,
+      "probability": 0.92
+    },
+    {
+      "word": "أي",
+      "start": 7.7,
+      "end": 7.82,
+      "probability": 0.83
+    },
+    {
+      "word": "خدع",
+      "start": 7.82,
+      "end": 8.16,
+      "probability": 0.88
+    },
+    {
+      "word": "هون؟",
+      "start": 8.16,
+      "end": 8.7,
+      "probability": 0.51
+    },
+    {
+      "word": "السر",
+      "start": 8.7,
+      "end": 9.06,
+      "probability": 0.75
+    },
+    {
+      "word": "إنه",
+      "start": 9.06,
+      "end": 9.3,
+      "probability": 0.25
+    },
+    {
+      "word": "جامعات",
+      "start": 9.3,
+      "end": 9.8,
+      "probability": 0.79
+    },
+    {
+      "word": "حكومية",
+      "start": 9.8,
+      "end": 10.3,
+      "probability": 0.86
+    },
+    {
+      "word": "مدعومة",
+      "start": 10.3,
+      "end": 10.78,
+      "probability": 0.88
+    },
+    {
+      "word": "وشهادات",
+      "start": 10.78,
+      "end": 11.62,
+      "probability": 0.7
+    },
+    {
+      "word": "معتمد",
+      "start": 11.62,
+      "end": 12.14,
+      "probability": 0.7
+    },
+    {
+      "word": "بشكل",
+      "start": 12.14,
+      "end": 12.5,
+      "probability": 0.8
+    },
+    {
+      "word": "دولي",
+      "start": 12.5,
+      "end": 13.02,
+      "probability": 0.63
+    },
+    {
+      "word": "وقصات",
+      "start": 13.02,
+      "end": 13.74,
+      "probability": 0.56
+    },
+    {
+      "word": "واضح",
+      "start": 13.74,
+      "end": 14.18,
+      "probability": 0.69
+    },
+    {
+      "word": "من",
+      "start": 14.18,
+      "end": 14.34,
+      "probability": 0.89
+    },
+    {
+      "word": "البداية",
+      "start": 14.34,
+      "end": 14.88,
+      "probability": 0.89
+    },
+    {
+      "word": "بدون",
+      "start": 14.88,
+      "end": 15.2,
+      "probability": 0.93
+    },
+    {
+      "word": "أي",
+      "start": 15.2,
+      "end": 15.36,
+      "probability": 0.63
+    },
+    {
+      "word": "رسوم",
+      "start": 15.36,
+      "end": 15.68,
+      "probability": 0.82
+    },
+    {
+      "word": "مخفية",
+      "start": 15.68,
+      "end": 16.18,
+      "probability": 0.73
+    },
+    {
+      "word": "وليشكزة",
+      "start": 16.72,
+      "end": 17.36,
+      "probability": 0.75
+    },
+    {
+      "word": "خستان",
+      "start": 17.36,
+      "end": 17.62,
+      "probability": 0.83
+    },
+    {
+      "word": "بالزاتية",
+      "start": 17.62,
+      "end": 18.08,
+      "probability": 0.71
+    },
+    {
+      "word": "الخيار",
+      "start": 18.08,
+      "end": 18.44,
+      "probability": 0.87
+    },
+    {
+      "word": "الأذكة",
+      "start": 18.44,
+      "end": 19.02,
+      "probability": 0.71
+    },
+    {
+      "word": "أول",
+      "start": 19.02,
+      "end": 19.66,
+      "probability": 0.59
+    },
+    {
+      "word": "ميزة",
+      "start": 19.66,
+      "end": 20.2,
+      "probability": 0.76
+    },
+    {
+      "word": "القبول",
+      "start": 20.2,
+      "end": 20.9,
+      "probability": 0.79
+    },
+    {
+      "word": "في",
+      "start": 20.9,
+      "end": 21.08,
+      "probability": 0.97
+    },
+    {
+      "word": "مباشر",
+      "start": 21.08,
+      "end": 21.68,
+      "probability": 0.89
+    },
+    {
+      "word": "بشهات",
+      "start": 21.68,
+      "end": 22.02,
+      "probability": 0.81
+    },
+    {
+      "word": "البكالورية",
+      "start": 22.02,
+      "end": 22.6,
+      "probability": 0.74
+    },
+    {
+      "word": "فقط",
+      "start": 22.6,
+      "end": 22.92,
+      "probability": 0.91
+    },
+    {
+      "word": "بدون",
+      "start": 22.92,
+      "end": 23.48,
+      "probability": 0.97
+    },
+    {
+      "word": "أي",
+      "start": 23.48,
+      "end": 23.56,
+      "probability": 0.85
+    },
+    {
+      "word": "تعقدات",
+      "start": 23.56,
+      "end": 24.08,
+      "probability": 0.52
+    },
+    {
+      "word": "أو",
+      "start": 24.08,
+      "end": 24.28,
+      "probability": 0.89
+    },
+    {
+      "word": "متحنات",
+      "start": 24.28,
+      "end": 24.74,
+      "probability": 0.62
+    },
+    {
+      "word": "إضافية",
+      "start": 24.74,
+      "end": 25.24,
+      "probability": 0.89
+    },
+    {
+      "word": "تاني",
+      "start": 25.74,
+      "end": 26.2,
+      "probability": 0.75
+    },
+    {
+      "word": "ميزة",
+      "start": 26.2,
+      "end": 26.62,
+      "probability": 0.97
+    },
+    {
+      "word": "الدراسة",
+      "start": 26.62,
+      "end": 27.54,
+      "probability": 0.96
+    },
+    {
+      "word": "كاملة",
+      "start": 27.54,
+      "end": 27.88,
+      "probability": 0.88
+    },
+    {
+      "word": "باللغة",
+      "start": 27.88,
+      "end": 28.26,
+      "probability": 0.91
+    },
+    {
+      "word": "الإنجليزية",
+      "start": 28.26,
+      "end": 28.92,
+      "probability": 0.79
+    },
+    {
+      "word": "والأهم",
+      "start": 28.92,
+      "end": 29.84,
+      "probability": 0.85
+    },
+    {
+      "word": "تكلفت",
+      "start": 29.84,
+      "end": 30.74,
+      "probability": 0.83
+    },
+    {
+      "word": "الدراسة",
+      "start": 30.74,
+      "end": 31.2,
+      "probability": 0.88
+    },
+    {
+      "word": "والمعيشة",
+      "start": 31.2,
+      "end": 31.84,
+      "probability": 0.95
+    },
+    {
+      "word": "اقتصادية",
+      "start": 31.84,
+      "end": 32.88,
+      "probability": 0.84
+    },
+    {
+      "word": "بتناسب",
+      "start": 32.88,
+      "end": 33.74,
+      "probability": 0.64
+    },
+    {
+      "word": "ميزاني",
+      "start": 33.74,
+      "end": 34.18,
+      "probability": 0.73
+    },
+    {
+      "word": "تلعيلة",
+      "start": 34.18,
+      "end": 34.64,
+      "probability": 0.64
+    },
+    {
+      "word": "من",
+      "start": 34.64,
+      "end": 34.72,
+      "probability": 0.98
+    },
+    {
+      "word": "غير",
+      "start": 34.72,
+      "end": 35.04,
+      "probability": 0.99
+    },
+    {
+      "word": "أي",
+      "start": 35.04,
+      "end": 35.32,
+      "probability": 0.71
+    },
+    {
+      "word": "ضغط",
+      "start": 35.32,
+      "end": 35.64,
+      "probability": 0.85
+    },
+    {
+      "word": "مالي",
+      "start": 35.64,
+      "end": 35.96,
+      "probability": 0.79
+    },
+    {
+      "word": "أكتب",
+      "start": 35.96,
+      "end": 36.8,
+      "probability": 0.63
+    },
+    {
+      "word": "كلمة",
+      "start": 36.8,
+      "end": 37.12,
+      "probability": 0.84
+    },
+    {
+      "word": "كذا",
+      "start": 37.12,
+      "end": 37.34,
+      "probability": 0.59
+    },
+    {
+      "word": "خستان",
+      "start": 37.34,
+      "end": 37.68,
+      "probability": 0.56
+    },
+    {
+      "word": "بالتعليقات",
+      "start": 37.68,
+      "end": 38.36,
+      "probability": 0.77
+    },
+    {
+      "word": "ورحيو",
+      "start": 38.36,
+      "end": 39.24,
+      "probability": 0.7
+    },
+    {
+      "word": "صلاك",
+      "start": 39.24,
+      "end": 39.56,
+      "probability": 0.39
+    },
+    {
+      "word": "دريل",
+      "start": 39.56,
+      "end": 39.82,
+      "probability": 0.87
+    },
+    {
+      "word": "الجامعات",
+      "start": 39.82,
+      "end": 40.42,
+      "probability": 0.87
+    },
+    {
+      "word": "والأقصاط",
+      "start": 40.42,
+      "end": 40.86,
+      "probability": 0.8
+    },
+    {
+      "word": "الكامل",
+      "start": 40.86,
+      "end": 41.34,
+      "probability": 0.89
+    },
+    {
+      "word": "على",
+      "start": 41.34,
+      "end": 41.42,
+      "probability": 0.83
+    },
+    {
+      "word": "الخاص",
+      "start": 41.42,
+      "end": 41.78,
+      "probability": 0.92
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "text": "ان فكرة الدراسة برغالية أو مستغرب لشكزة خستان الخاصة",
+      "words": [
+        {
+          "word": "ان",
+          "start": 0.0,
+          "end": 0.08,
+          "probability": 0.06
+        },
+        {
+          "word": "فكرة",
+          "start": 0.08,
+          "end": 0.42,
+          "probability": 0.56
+        },
+        {
+          "word": "الدراسة",
+          "start": 0.42,
+          "end": 0.86,
+          "probability": 0.77
+        },
+        {
+          "word": "برغالية",
+          "start": 0.86,
+          "end": 1.44,
+          "probability": 0.87
+        },
+        {
+          "word": "أو",
+          "start": 1.44,
+          "end": 1.84,
+          "probability": 0.44
+        },
+        {
+          "word": "مستغرب",
+          "start": 1.84,
+          "end": 2.36,
+          "probability": 0.8
+        },
+        {
+          "word": "لشكزة",
+          "start": 2.36,
+          "end": 2.84,
+          "probability": 0.66
+        },
+        {
+          "word": "خستان",
+          "start": 2.84,
+          "end": 3.18,
+          "probability": 0.82
+        },
+        {
+          "word": "الخاصة",
+          "start": 3.18,
+          "end": 4.0,
+          "probability": 0.57
+        }
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 6.54,
+      "text": "طيب وين الخدعة؟ تعال نحسب سواء",
+      "words": [
+        {
+          "word": "طيب",
+          "start": 4.0,
+          "end": 4.46,
+          "probability": 0.76
+        },
+        {
+          "word": "وين",
+          "start": 4.46,
+          "end": 4.82,
+          "probability": 0.6
+        },
+        {
+          "word": "الخدعة؟",
+          "start": 4.82,
+          "end": 5.7,
+          "probability": 0.55
+        },
+        {
+          "word": "تعال",
+          "start": 5.7,
+          "end": 5.96,
+          "probability": 0.91
+        },
+        {
+          "word": "نحسب",
+          "start": 5.96,
+          "end": 6.2,
+          "probability": 0.76
+        },
+        {
+          "word": "سواء",
+          "start": 6.2,
+          "end": 6.54,
+          "probability": 0.48
+        }
+      ]
+    },
+    {
+      "start": 6.54,
+      "end": 8.7,
+      "text": "ما في أي خدع هون؟",
+      "words": [
+        {
+          "word": "ما",
+          "start": 6.54,
+          "end": 7.54,
+          "probability": 0.37
+        },
+        {
+          "word": "في",
+          "start": 7.54,
+          "end": 7.7,
+          "probability": 0.92
+        },
+        {
+          "word": "أي",
+          "start": 7.7,
+          "end": 7.82,
+          "probability": 0.83
+        },
+        {
+          "word": "خدع",
+          "start": 7.82,
+          "end": 8.16,
+          "probability": 0.88
+        },
+        {
+          "word": "هون؟",
+          "start": 8.16,
+          "end": 8.7,
+          "probability": 0.51
+        }
+      ]
+    },
+    {
+      "start": 8.7,
+      "end": 10.78,
+      "text": "السر إنه جامعات حكومية مدعومة",
+      "words": [
+        {
+          "word": "السر",
+          "start": 8.7,
+          "end": 9.06,
+          "probability": 0.75
+        },
+        {
+          "word": "إنه",
+          "start": 9.06,
+          "end": 9.3,
+          "probability": 0.25
+        },
+        {
+          "word": "جامعات",
+          "start": 9.3,
+          "end": 9.8,
+          "probability": 0.79
+        },
+        {
+          "word": "حكومية",
+          "start": 9.8,
+          "end": 10.3,
+          "probability": 0.86
+        },
+        {
+          "word": "مدعومة",
+          "start": 10.3,
+          "end": 10.78,
+          "probability": 0.88
+        }
+      ]
+    },
+    {
+      "start": 10.78,
+      "end": 13.02,
+      "text": "وشهادات معتمد بشكل دولي",
+      "words": [
+        {
+          "word": "وشهادات",
+          "start": 10.78,
+          "end": 11.62,
+          "probability": 0.7
+        },
+        {
+          "word": "معتمد",
+          "start": 11.62,
+          "end": 12.14,
+          "probability": 0.7
+        },
+        {
+          "word": "بشكل",
+          "start": 12.14,
+          "end": 12.5,
+          "probability": 0.8
+        },
+        {
+          "word": "دولي",
+          "start": 12.5,
+          "end": 13.02,
+          "probability": 0.63
+        }
+      ]
+    },
+    {
+      "start": 13.02,
+      "end": 16.18,
+      "text": "وقصات واضح من البداية بدون أي رسوم مخفية",
+      "words": [
+        {
+          "word": "وقصات",
+          "start": 13.02,
+          "end": 13.74,
+          "probability": 0.56
+        },
+        {
+          "word": "واضح",
+          "start": 13.74,
+          "end": 14.18,
+          "probability": 0.69
+        },
+        {
+          "word": "من",
+          "start": 14.18,
+          "end": 14.34,
+          "probability": 0.89
+        },
+        {
+          "word": "البداية",
+          "start": 14.34,
+          "end": 14.88,
+          "probability": 0.89
+        },
+        {
+          "word": "بدون",
+          "start": 14.88,
+          "end": 15.2,
+          "probability": 0.93
+        },
+        {
+          "word": "أي",
+          "start": 15.2,
+          "end": 15.36,
+          "probability": 0.63
+        },
+        {
+          "word": "رسوم",
+          "start": 15.36,
+          "end": 15.68,
+          "probability": 0.82
+        },
+        {
+          "word": "مخفية",
+          "start": 15.68,
+          "end": 16.18,
+          "probability": 0.73
+        }
+      ]
+    },
+    {
+      "start": 16.72,
+      "end": 19.02,
+      "text": "وليشكزة خستان بالزاتية الخيار الأذكة",
+      "words": [
+        {
+          "word": "وليشكزة",
+          "start": 16.72,
+          "end": 17.36,
+          "probability": 0.75
+        },
+        {
+          "word": "خستان",
+          "start": 17.36,
+          "end": 17.62,
+          "probability": 0.83
+        },
+        {
+          "word": "بالزاتية",
+          "start": 17.62,
+          "end": 18.08,
+          "probability": 0.71
+        },
+        {
+          "word": "الخيار",
+          "start": 18.08,
+          "end": 18.44,
+          "probability": 0.87
+        },
+        {
+          "word": "الأذكة",
+          "start": 18.44,
+          "end": 19.02,
+          "probability": 0.71
+        }
+      ]
+    },
+    {
+      "start": 19.02,
+      "end": 22.92,
+      "text": "أول ميزة القبول في مباشر بشهات البكالورية فقط",
+      "words": [
+        {
+          "word": "أول",
+          "start": 19.02,
+          "end": 19.66,
+          "probability": 0.59
+        },
+        {
+          "word": "ميزة",
+          "start": 19.66,
+          "end": 20.2,
+          "probability": 0.76
+        },
+        {
+          "word": "القبول",
+          "start": 20.2,
+          "end": 20.9,
+          "probability": 0.79
+        },
+        {
+          "word": "في",
+          "start": 20.9,
+          "end": 21.08,
+          "probability": 0.97
+        },
+        {
+          "word": "مباشر",
+          "start": 21.08,
+          "end": 21.68,
+          "probability": 0.89
+        },
+        {
+          "word": "بشهات",
+          "start": 21.68,
+          "end": 22.02,
+          "probability": 0.81
+        },
+        {
+          "word": "البكالورية",
+          "start": 22.02,
+          "end": 22.6,
+          "probability": 0.74
+        },
+        {
+          "word": "فقط",
+          "start": 22.6,
+          "end": 22.92,
+          "probability": 0.91
+        }
+      ]
+    },
+    {
+      "start": 22.92,
+      "end": 25.24,
+      "text": "بدون أي تعقدات أو متحنات إضافية",
+      "words": [
+        {
+          "word": "بدون",
+          "start": 22.92,
+          "end": 23.48,
+          "probability": 0.97
+        },
+        {
+          "word": "أي",
+          "start": 23.48,
+          "end": 23.56,
+          "probability": 0.85
+        },
+        {
+          "word": "تعقدات",
+          "start": 23.56,
+          "end": 24.08,
+          "probability": 0.52
+        },
+        {
+          "word": "أو",
+          "start": 24.08,
+          "end": 24.28,
+          "probability": 0.89
+        },
+        {
+          "word": "متحنات",
+          "start": 24.28,
+          "end": 24.74,
+          "probability": 0.62
+        },
+        {
+          "word": "إضافية",
+          "start": 24.74,
+          "end": 25.24,
+          "probability": 0.89
+        }
+      ]
+    },
+    {
+      "start": 25.76,
+      "end": 28.92,
+      "text": "تاني ميزة الدراسة كاملة باللغة الإنجليزية",
+      "words": [
+        {
+          "word": "تاني",
+          "start": 25.74,
+          "end": 26.2,
+          "probability": 0.75
+        },
+        {
+          "word": "ميزة",
+          "start": 26.2,
+          "end": 26.62,
+          "probability": 0.97
+        },
+        {
+          "word": "الدراسة",
+          "start": 26.62,
+          "end": 27.54,
+          "probability": 0.96
+        },
+        {
+          "word": "كاملة",
+          "start": 27.54,
+          "end": 27.88,
+          "probability": 0.88
+        },
+        {
+          "word": "باللغة",
+          "start": 27.88,
+          "end": 28.26,
+          "probability": 0.91
+        },
+        {
+          "word": "الإنجليزية",
+          "start": 28.26,
+          "end": 28.92,
+          "probability": 0.79
+        }
+      ]
+    },
+    {
+      "start": 28.92,
+      "end": 32.88,
+      "text": "والأهم تكلفت الدراسة والمعيشة اقتصادية",
+      "words": [
+        {
+          "word": "والأهم",
+          "start": 28.92,
+          "end": 29.84,
+          "probability": 0.85
+        },
+        {
+          "word": "تكلفت",
+          "start": 29.84,
+          "end": 30.74,
+          "probability": 0.83
+        },
+        {
+          "word": "الدراسة",
+          "start": 30.74,
+          "end": 31.2,
+          "probability": 0.88
+        },
+        {
+          "word": "والمعيشة",
+          "start": 31.2,
+          "end": 31.84,
+          "probability": 0.95
+        },
+        {
+          "word": "اقتصادية",
+          "start": 31.84,
+          "end": 32.88,
+          "probability": 0.84
+        }
+      ]
+    },
+    {
+      "start": 32.88,
+      "end": 35.96,
+      "text": "بتناسب ميزاني تلعيلة من غير أي ضغط مالي",
+      "words": [
+        {
+          "word": "بتناسب",
+          "start": 32.88,
+          "end": 33.74,
+          "probability": 0.64
+        },
+        {
+          "word": "ميزاني",
+          "start": 33.74,
+          "end": 34.18,
+          "probability": 0.73
+        },
+        {
+          "word": "تلعيلة",
+          "start": 34.18,
+          "end": 34.64,
+          "probability": 0.64
+        },
+        {
+          "word": "من",
+          "start": 34.64,
+          "end": 34.72,
+          "probability": 0.98
+        },
+        {
+          "word": "غير",
+          "start": 34.72,
+          "end": 35.04,
+          "probability": 0.99
+        },
+        {
+          "word": "أي",
+          "start": 35.04,
+          "end": 35.32,
+          "probability": 0.71
+        },
+        {
+          "word": "ضغط",
+          "start": 35.32,
+          "end": 35.64,
+          "probability": 0.85
+        },
+        {
+          "word": "مالي",
+          "start": 35.64,
+          "end": 35.96,
+          "probability": 0.79
+        }
+      ]
+    },
+    {
+      "start": 35.96,
+      "end": 38.36,
+      "text": "أكتب كلمة كذا خستان بالتعليقات",
+      "words": [
+        {
+          "word": "أكتب",
+          "start": 35.96,
+          "end": 36.8,
+          "probability": 0.63
+        },
+        {
+          "word": "كلمة",
+          "start": 36.8,
+          "end": 37.12,
+          "probability": 0.84
+        },
+        {
+          "word": "كذا",
+          "start": 37.12,
+          "end": 37.34,
+          "probability": 0.59
+        },
+        {
+          "word": "خستان",
+          "start": 37.34,
+          "end": 37.68,
+          "probability": 0.56
+        },
+        {
+          "word": "بالتعليقات",
+          "start": 37.68,
+          "end": 38.36,
+          "probability": 0.77
+        }
+      ]
+    },
+    {
+      "start": 38.36,
+      "end": 41.78,
+      "text": "ورحيو صلاك دريل الجامعات والأقصاط الكامل على الخاص",
+      "words": [
+        {
+          "word": "ورحيو",
+          "start": 38.36,
+          "end": 39.24,
+          "probability": 0.7
+        },
+        {
+          "word": "صلاك",
+          "start": 39.24,
+          "end": 39.56,
+          "probability": 0.39
+        },
+        {
+          "word": "دريل",
+          "start": 39.56,
+          "end": 39.82,
+          "probability": 0.87
+        },
+        {
+          "word": "الجامعات",
+          "start": 39.82,
+          "end": 40.42,
+          "probability": 0.87
+        },
+        {
+          "word": "والأقصاط",
+          "start": 40.42,
+          "end": 40.86,
+          "probability": 0.8
+        },
+        {
+          "word": "الكامل",
+          "start": 40.86,
+          "end": 41.34,
+          "probability": 0.89
+        },
+        {
+          "word": "على",
+          "start": 41.34,
+          "end": 41.42,
+          "probability": 0.83
+        },
+        {
+          "word": "الخاص",
+          "start": 41.42,
+          "end": 41.78,
+          "probability": 0.92
+        }
+      ]
+    }
+  ]
+}

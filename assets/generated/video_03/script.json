@@ -1,0 +1,161 @@
+{
+  "videoId": "video_03",
+  "fps": 30,
+  "mode": "organic",
+  "track": "advisory_ui",
+  "surfacePalette": "v2.5-polarity-flips",
+  "expressiveScenes": false,
+  "hookNumber": 25,
+  "hookMatrixCategory": "المجموعة الثالثة — السلطة والخطوات العملية (أنثوي Aoede)",
+  "voicePersona": "female",
+  "voiceName": "Aoede",
+  "oneSentenceIdea": "أربع خطوات مرتّبة تنقل طالب البكالوريا السورية من تسليم شهادته إلى مقعده الجامعي وسكنه في كازاخستان بدون حيرة.",
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "type": "hook",
+      "surface": "dark",
+      "component": "IrisPortalReveal + KineticHeader + LivePhraseReveal",
+      "shotSpec": "لقطة واسعة تفتح عبر بوابة دائرية لصورة أستانا مع حركة كاميرا بطيئة 1.00 -> 1.03",
+      "pauseAfterSec": 0.42,
+      "visualText": {
+        "eyebrow": "طلاب البكالوريا السورية",
+        "lines": [
+          {
+            "text": "4 خطوات فقط"
+          },
+          {
+            "text": "توصلك لجامعتك بكازاخستان",
+            "highlight": "4 خطوات فقط"
+          }
+        ]
+      },
+      "text": "4 خطوات فقط توصلك لجامعتك بكازاخستان",
+      "highlight": [
+        "4 خطوات فقط"
+      ],
+      "deliveryEn": "Speak in a light, youthful, expressive Syrian female voice. Start with genuine wonder and surprised concern on 'معقول تخلّص بكالوريا سورية… وتضل محتار من وين تبلّش؟', pause for 0.4s, then smile and rise in confident, warm excitement on 'هي الأربع خطوات بالضبط، اللي بتاخدك عجامعتك بِكازاخِستان.'",
+      "delivery": "بدء بتعجّب واستغراب لطيف، ثم وقفة تشويق قصيرة، وصعود واثق وحماسي عند الأربع خطوات.",
+      "ttsText": "معقول تخلّص بكالوريا سورية… وتضل محتار من وين تبلّش؟ … لا تشيل هم! لو كنت مكانك اليوم… هي الأربع خطوات بالضبط، اللي بتاخدك عجامعتك بِكازاخِستان.",
+      "vo": "معقول تخلّص بكالوريا سورية… وتضل محتار من وين تبلّش؟ … لا تشيل هم! لو كنت مكانك اليوم… هي الأربع خطوات بالضبط، اللي بتاخدك عجامعتك بِكازاخِستان.",
+      "duration": 353,
+      "voDur": 11.76,
+      "voStartSec": 0.0
+    },
+    {
+      "id": "scene_02_docs_admission",
+      "type": "steps_wheel",
+      "surface": "light",
+      "component": "KineticScrollWheel + LivePhraseReveal",
+      "shotSpec": "انقلاب لوني فاتح (Polarity Flip) مع لقطة متوسطة للعجلة العمودية المتدحرجة",
+      "pauseAfterSec": 0.4,
+      "visualText": {
+        "title": "رحلتك خطوة بخطوة",
+        "eyebrow": "القبول الجامعي الرسمي",
+        "items": [
+          {
+            "label": "01 تجهيز الأوراق",
+            "sublabel": "شهادة البكالوريا وجواز السفر"
+          },
+          {
+            "label": "02 القبول الجامعي",
+            "sublabel": "إصدار القبول الرسمي باسمك"
+          },
+          {
+            "label": "03 ملف التأشيرة",
+            "sublabel": "تجهيز الفيزا بإشراف كامل"
+          }
+        ]
+      },
+      "text": "تجهيز الأوراق والقبول الجامعي الرسمي",
+      "deliveryEn": "Speak with lively, clear, encouraging momentum like a helpful older sister, pausing naturally at '...', and lifting happily on 'بكل سهولة!'.",
+      "delivery": "إيقاع حيوي متصاعد ومشجّع بابتسامة صوتية واضحة.",
+      "ttsText": "أوّل خطوة… منجهّز أوراقك الأساسية وبس، شهادة البكالوريا السورية، وجواز السفر. وتاني خطوة… منقدّم عالجامعة المناسْبة، وبيطلع القُبول الجامعي الرَّسمي بِاسمك، بكل سهولة!",
+      "vo": "أوّل خطوة… منجهّز أوراقك الأساسية وبس، شهادة البكالوريا السورية، وجواز السفر. وتاني خطوة… منقدّم عالجامعة المناسْبة، وبيطلع القُبول الجامعي الرَّسمي بِاسمك، بكل سهولة!",
+      "duration": 325,
+      "voDur": 10.82,
+      "voStartSec": 11.76
+    },
+    {
+      "id": "scene_03_visa_folder",
+      "type": "visa_trust",
+      "surface": "alert",
+      "component": "DocumentFolderSVG + KineticHeader + LivePhraseReveal",
+      "shotSpec": "انقلاب لوني داكن للتأكيد مع لقطة قريبة لدمج المستندات وختم الفيزا",
+      "pauseAfterSec": 0.42,
+      "visualText": {
+        "eyebrow": "الخطوة 03 • الأهم للأهل",
+        "lines": [
+          {
+            "text": "ملف الفيزا بإشرافنا"
+          },
+          {
+            "text": "من البداية حتى السفر",
+            "highlight": "بإشرافنا"
+          }
+        ],
+        "documents": [
+          "الشهادة",
+          "الجواز",
+          "القبول",
+          "الدعوة"
+        ],
+        "stampLabel": "ملف الفيزا جاهز ✓"
+      },
+      "text": "ملف الفيزا بإشرافنا من البداية حتى السفر",
+      "highlight": [
+        "بإشرافنا"
+      ],
+      "deliveryEn": "Shift noticeably to a soft, warm, deeply tender and reassuring tone speaking straight to the parents' hearts, with gentle pauses at '...'.",
+      "delivery": "تحوّل عاطفي دافئ وحنون يطمئن قلب الأم والأب بوقفات مريحة.",
+      "ttsText": "والخطوة التالتة… هي الأهم لقلب كل أم وأب. … منجهّز معك ملف فيزا الدراسة كامل خطوة بخطوة… لحتى تسافر، وأنتَ وأهلك مطمّنين عالآخر.",
+      "vo": "والخطوة التالتة… هي الأهم لقلب كل أم وأب. … منجهّز معك ملف فيزا الدراسة كامل خطوة بخطوة… لحتى تسافر، وأنتَ وأهلك مطمّنين عالآخر.",
+      "duration": 325,
+      "voDur": 10.82,
+      "voStartSec": 22.58
+    },
+    {
+      "id": "scene_04_arrival_dorm",
+      "type": "arrival_wireframe",
+      "surface": "light",
+      "component": "WireframeFocus + IrisPortalReveal + LivePhraseReveal",
+      "shotSpec": "انقلاب لوني فاتح مع إطار تحديد هندسي وبوابة دائرية لصورة الحرم الجامعي",
+      "pauseAfterSec": 0.4,
+      "visualText": {
+        "eyebrow": "الخطوة 04 • عند الوصول",
+        "headline": "استقبال بالمطار وسكن جامعي جاهز"
+      },
+      "text": "استقبال بالمطار وسكن جامعي جاهز",
+      "deliveryEn": "Lift your voice with bright delight and wonder on 'والأحلى من هيك… الخطوة الرابعة!', sounding genuinely excited and welcoming.",
+      "delivery": "طاقة متصاعدة وفرحة واضحة في الصوت عند استقبال المطار والسكن.",
+      "ttsText": "والأحلى من هيك… الخطوة الرابعة! لمّا توصل بِكازاخِستان… فريقنا بيستقبلك من المطار، وبيأمّنلك السَّكَن الجامعي من أوّل يوم.",
+      "vo": "والأحلى من هيك… الخطوة الرابعة! لمّا توصل بِكازاخِستان… فريقنا بيستقبلك من المطار، وبيأمّنلك السَّكَن الجامعي من أوّل يوم.",
+      "duration": 254,
+      "voDur": 8.47,
+      "voStartSec": 33.4
+    },
+    {
+      "id": "scene_05_cta",
+      "type": "cta",
+      "surface": "dark",
+      "component": "CompleteCTACard",
+      "shotSpec": "انقلاب لوني ختامي داكن مع خطوة واحدة واضحة للتواصل عبر واتساب",
+      "pauseAfterSec": 0.0,
+      "visualText": {
+        "headline": "احجز استشارتك المجانية الآن",
+        "subtitle": "فريق الهلال يجهز قبولك وسفرك خطوة بخطوة",
+        "whatsappNumber": "+90 534 732 8625",
+        "handle": "@alhilal.education"
+      },
+      "text": "احجز استشارتك المجانية الآن",
+      "deliveryEn": "Ask warmly with an engaging upward smile on 'شفت قديش الموضوع بسيط؟', pause briefly, then give a friendly, confident invitation.",
+      "ttsText": "شفت قديش الموضوع بسيط؟ … تواصل معنا هَلّأ عالواتساب، وخلّينا نبلّش معك بأوّل خطوة.",
+      "vo": "شفت قديش الموضوع بسيط؟ … تواصل معنا هَلّأ عالواتساب، وخلّينا نبلّش معك بأوّل خطوة.",
+      "duration": 198,
+      "voDur": 6.59,
+      "voStartSec": 41.87
+    }
+  ],
+  "voiceover": "assets/generated/video_03/audio/full_voiceover.mp3",
+  "voVolume": 1.0
+}
